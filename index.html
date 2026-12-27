@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlīdzību platforma — prototips</title>
+<style>
+:root{--bg:#f4f5fb;--card:#fff;--ink:#172033;--muted:#697386;--line:#e6e9f1;--accent:#6046d8;--accent2:#8b5cf6;--green:#14804a;--soft:#f0edff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:#17152d;color:#fff;padding:22px max(20px,calc((100% - 1080px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:19px;letter-spacing:.2px}.brand span{color:#c3b5ff}.tag{font-size:12px;padding:5px 9px;border-radius:20px;background:#312d52;color:#e5e0ff}
+main{max-width:1080px;margin:28px auto;padding:0 18px}.intro{margin-bottom:20px}.intro h1{font-size:28px;margin:0 0 5px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.35fr .85fr;gap:18px}.panel,.task,.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 18px rgba(28,32,55,.04)}.panel{padding:20px}.balance{background:linear-gradient(135deg,#4d36bd,#7857e8);color:#fff;border:0}.balance .muted{color:#e2dcff}.amount{font-size:34px;font-weight:800;margin:8px 0}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.stat{padding:13px}.stat strong{display:block;font-size:20px}.section-title{font-size:18px;font-weight:750;margin:0 0 14px}.task-list{display:grid;gap:11px}.task{padding:15px;display:flex;align-items:center;justify-content:space-between;gap:12px}.task h3{margin:0 0 3px;font-size:15px}.task p{margin:0;color:var(--muted);font-size:13px}.reward{white-space:nowrap;font-weight:750;color:var(--green)}button{border:0;border-radius:10px;padding:10px 14px;background:var(--accent);color:white;font-weight:700;cursor:pointer}button:hover{filter:brightness(1.06)}button.secondary{background:#eeeafd;color:#4430a5}button:disabled{opacity:.55;cursor:not-allowed}.note{font-size:12px;color:var(--muted);margin-top:13px}.history{font-size:13px;color:var(--muted);min-height:44px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.pill{display:inline-block;background:#eaf7ef;color:#17633d;padding:4px 8px;border-radius:20px;font-size:12px;font-weight:700}.warning{margin-top:18px;background:#fff8e6;border:1px solid #f4dfaa;border-radius:12px;padding:13px;color:#684c0b;font-size:13px}.footer{margin:20px 0 40px;color:var(--muted);font-size:12px;text-align:center}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.intro h1{font-size:24px}.task{align-items:flex-start;flex-direction:column}.task .right{width:100%;display:flex;justify-content:space-between;align-items:center}}
+</style>
+</head>
+<body>
+<header><div class="brand">ATLĪDZĪBU <span>PLATFORMA</span></div><div class="tag">PIRMĀ DEMO VERSIJA</div></header>
+<main>
+  <div class="intro"><h1>Laipni lūgts!</h1><div class="muted">Šeit lietotāji varēs atrast uzdevumus un uzkrāt atlīdzību.</div></div>
+  <div class="grid">
+    <section class="panel">
+      <h2 class="section-title">Pieejamie uzdevumi</h2>
+      <div class="task-list">
+        <article class="task"><div><h3>Izmēģini aptaujas sadaļu</h3><p>Demo uzdevums — tikai saskarnes pārbaudei.</p></div><div class="right"><span class="reward">+10 punkti</span> <button onclick="completeTask(this,10,'Aptaujas sadaļas demo')">Izmēģināt</button></div></article>
+        <article class="task"><div><h3>Apskati spēļu piedāvājumu sadaļu</h3><p>Demo uzdevums — ārējs piedāvājums vēl nav pieslēgts.</p></div><div class="right"><span class="reward">+15 punkti</span> <button onclick="completeTask(this,15,'Spēļu sadaļas demo')">Izmēģināt</button></div></article>
+        <article class="task"><div><h3>Atver atlīdzību noteikumus</h3><p>Demo uzdevums — pārbaudi, kā izskatās uzdevumu saraksts.</p></div><div class="right"><span class="reward">+5 punkti</span> <button onclick="completeTask(this,5,'Noteikumu sadaļas demo')">Izmēģināt</button></div></article>
+      </div>
+      <div class="note">Punkti šajā prototipā ir tikai izmēģinājuma skaitļi. Tie nav īsta nauda un nav izmaksājami.</div>
+    </section>
+    <aside>
+      <section class="panel balance">
+        <div class="muted">Demo bilance</div><div class="amount"><span id="points">0</span> punkti</div><div class="muted">1 punkta vērtība un izmaksu kārtība vēl nav noteikta.</div>
+      </section>
+      <div class="stats">
+        <div class="stat"><span class="muted">Izpildīti demo uzdevumi</span><strong id="completed">0</strong></div>
+        <div class="stat"><span class="muted">Reālā izmaksa</span><strong>Nav pieslēgta</strong></div>
+      </div>
+      <section class="panel" style="margin-top:14px">
+        <h2 class="section-title">Pēdējās darbības</h2><div id="history" class="history">Pagaidām darbību nav.</div>
+        <div class="actions"><button class="secondary" onclick="resetDemo()">Atiestatīt demo</button></div>
+      </section>
+    </aside>
+  </div>
+  <div class="warning"><strong>Svarīgi:</strong> šī ir tikai lokāla demonstrācija. Nav pieslēgts reklāmu partneris, lietotāju konti, serveris vai maksājumi. Reālas atlīdzības drīkstēs pievienot tikai pēc partnera apstiprinājuma un skaidriem noteikumiem.</div>
+  <div class="footer">Prototips darbojas šajā pārlūkā. Nekādi kontu dati netiek vākti vai sūtīti.</div>
+</main>
+<script>
+let points=0, completed=0; const history=[];
+function completeTask(btn,value,label){if(btn.disabled)return;btn.disabled=true;btn.textContent='Pārbaudīts';points+=value;completed++;history.unshift(label+' (+'+value+' demo punkti)');document.getElementById('points').textContent=points;document.getElementById('completed').textContent=completed;renderHistory();}
+function renderHistory(){document.getElementById('history').textContent=history.length?history.slice(0,4).join(' • '):'Pagaidām darbību nav.';}
+function resetDemo(){points=0;completed=0;history.length=0;document.getElementById('points').textContent='0';document.getElementById('completed').textContent='0';document.querySelectorAll('.task button').forEach((b)=>{b.disabled=false;b.textContent='Izmēģināt'});renderHistory();}
+</script>
+</body>
+</html>
