@@ -1,55 +1,131 @@
 <!doctype html>
-<html lang="lv">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Atlīdzību platforma — prototips</title>
-<style>
-:root{--bg:#f4f5fb;--card:#fff;--ink:#172033;--muted:#697386;--line:#e6e9f1;--accent:#6046d8;--accent2:#8b5cf6;--green:#14804a;--soft:#f0edff}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
-header{background:#17152d;color:#fff;padding:22px max(20px,calc((100% - 1080px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.brand{font-weight:800;font-size:19px;letter-spacing:.2px}.brand span{color:#c3b5ff}.tag{font-size:12px;padding:5px 9px;border-radius:20px;background:#312d52;color:#e5e0ff}
-main{max-width:1080px;margin:28px auto;padding:0 18px}.intro{margin-bottom:20px}.intro h1{font-size:28px;margin:0 0 5px}.muted{color:var(--muted)}
-.grid{display:grid;grid-template-columns:1.35fr .85fr;gap:18px}.panel,.task,.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 4px 18px rgba(28,32,55,.04)}.panel{padding:20px}.balance{background:linear-gradient(135deg,#4d36bd,#7857e8);color:#fff;border:0}.balance .muted{color:#e2dcff}.amount{font-size:34px;font-weight:800;margin:8px 0}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.stat{padding:13px}.stat strong{display:block;font-size:20px}.section-title{font-size:18px;font-weight:750;margin:0 0 14px}.task-list{display:grid;gap:11px}.task{padding:15px;display:flex;align-items:center;justify-content:space-between;gap:12px}.task h3{margin:0 0 3px;font-size:15px}.task p{margin:0;color:var(--muted);font-size:13px}.reward{white-space:nowrap;font-weight:750;color:var(--green)}button{border:0;border-radius:10px;padding:10px 14px;background:var(--accent);color:white;font-weight:700;cursor:pointer}button:hover{filter:brightness(1.06)}button.secondary{background:#eeeafd;color:#4430a5}button:disabled{opacity:.55;cursor:not-allowed}.note{font-size:12px;color:var(--muted);margin-top:13px}.history{font-size:13px;color:var(--muted);min-height:44px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.pill{display:inline-block;background:#eaf7ef;color:#17633d;padding:4px 8px;border-radius:20px;font-size:12px;font-weight:700}.warning{margin-top:18px;background:#fff8e6;border:1px solid #f4dfaa;border-radius:12px;padding:13px;color:#684c0b;font-size:13px}.footer{margin:20px 0 40px;color:var(--muted);font-size:12px;text-align:center}
-@media(max-width:760px){.grid{grid-template-columns:1fr}.intro h1{font-size:24px}.task{align-items:flex-start;flex-direction:column}.task .right{width:100%;display:flex;justify-content:space-between;align-items:center}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A transparent European rewards platform in preparation. Optional surveys, games and rewarded offers will be available after partner approval.">
+  <meta name="theme-color" content="#101a3c">
+  <title>Reward Platform — European rewards, transparently</title>
+  <style>
+    :root{--ink:#17213a;--muted:#66718a;--line:#e4e9f2;--bg:#f4f6fb;--paper:#fff;--navy:#101a3c;--navy2:#182957;--accent:#6046d8;--accent2:#8b5cf6;--teal:#16b8b0;--gold:#ffcf66;--good:#16794b;--warning:#fff7e6;--warning-line:#efd28d;--shadow:0 12px 38px rgba(20,32,67,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+    a{color:inherit}button{font:inherit}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+    header{background:linear-gradient(120deg,var(--navy),#1a2e66);color:#fff;padding:19px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:12px;font-weight:850;font-size:19px;letter-spacing:.02em}.mark{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#29d0cb,#5f54e8);box-shadow:0 8px 22px #080f2b88;font-size:21px}.brand span{color:#c8c0ff}.nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.nav a{text-decoration:none;color:#e3e9ff;font-size:14px}.nav a:hover{text-decoration:underline;color:white}
+    .hero{background:radial-gradient(circle at 85% 25%,#324b99 0,transparent 30%),linear-gradient(120deg,#101a3c,#172955);color:white;padding:70px 0 62px}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#d9d4ff;background:#ffffff13;border:1px solid #ffffff27;padding:7px 12px;border-radius:99px;font-size:13px;font-weight:700}.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.04em;margin:19px 0 16px}.hero h1 em{font-style:normal;color:#69e0da}.hero p{font-size:18px;color:#d2daf3;max-width:620px;margin:0 0 25px}.hero-note{font-size:13px;color:#bac7e8;border-left:3px solid var(--teal);padding-left:12px;margin-top:22px}.hero-card{background:#ffffff12;border:1px solid #ffffff27;padding:22px;border-radius:23px;box-shadow:0 20px 50px #050d25a8}.hero-card h2{margin:0 0 8px;font-size:18px}.hero-card p{font-size:14px;margin:0;color:#d3ddf8}.steps-mini{display:grid;gap:12px;margin-top:18px}.mini{display:flex;gap:12px;align-items:flex-start;padding:12px;background:#ffffff0b;border-radius:14px}.num{flex:0 0 28px;height:28px;border-radius:9px;display:grid;place-items:center;background:#5249c8;color:white;font-weight:800;font-size:13px}.mini strong{display:block;font-size:14px}.mini small{color:#c3cee9;font-size:12px}
+    .notice{margin:24px auto 0;background:var(--warning);border:1px solid var(--warning-line);border-radius:16px;padding:15px 18px;color:#644b14;font-size:14px;display:flex;gap:12px;align-items:flex-start}.notice b{display:block;margin-bottom:2px}.notice .symbol{font-size:20px}
+    main{padding:38px 0 64px}.section{margin:0 0 26px}.section-head{max-width:720px;margin-bottom:18px}.section-head h2{margin:0 0 6px;font-size:26px;letter-spacing:-.025em}.section-head p{margin:0;color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:var(--shadow)}.icon{width:42px;height:42px;border-radius:13px;background:#efedff;color:#4e3ec1;display:grid;place-items:center;font-size:20px;margin-bottom:13px}.card h3{margin:0 0 7px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .process{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.process article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.process .step{color:var(--accent);font-weight:850;font-size:13px;letter-spacing:.08em}.process h3{font-size:16px;margin:6px 0}.process p{margin:0;color:var(--muted);font-size:14px}
+    .status{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:18px;padding:19px 21px;box-shadow:var(--shadow)}.status-left{display:flex;align-items:center;gap:13px}.status-dot{width:12px;height:12px;border-radius:50%;background:#dfa52a;box-shadow:0 0 0 5px #fff3d4}.status strong{display:block}.status small{color:var(--muted)}.badge{background:#fff3d4;color:#795515;padding:6px 10px;border-radius:99px;font-size:12px;font-weight:800}
+    .faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}.faq details,.legal details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 17px}.faq summary,.legal summary{cursor:pointer;font-weight:750}.faq p,.legal p,.legal li{color:var(--muted);font-size:14px}.faq p{margin:10px 0 0}
+    .legal{display:grid;grid-template-columns:1fr 1fr;gap:12px}.legal details{scroll-margin-top:20px}.legal details[open] summary{margin-bottom:10px}.legal ul{padding-left:20px}.legal a{color:#4b3bb4}
+    footer{background:#0d1633;color:#d7def4;padding:28px 0}.foot{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}.foot p{margin:0;color:#aebcdd;font-size:13px}.foot a{color:#d7d0ff}.foot small{display:block;color:#9eacd0;margin-top:8px;max-width:720px}
+    @media(max-width:820px){.hero-grid{grid-template-columns:1fr}.cards,.process{grid-template-columns:1fr}.faq,.legal{grid-template-columns:1fr}.hero{padding:48px 0}.nav{gap:12px}}
+  </style>
 </head>
 <body>
-<header><div class="brand">ATLĪDZĪBU <span>PLATFORMA</span></div><div class="tag">PIRMĀ DEMO VERSIJA</div></header>
-<main>
-  <div class="intro"><h1>Laipni lūgts!</h1><div class="muted">Šeit lietotāji varēs atrast uzdevumus un uzkrāt atlīdzību.</div></div>
-  <div class="grid">
-    <section class="panel">
-      <h2 class="section-title">Pieejamie uzdevumi</h2>
-      <div class="task-list">
-        <article class="task"><div><h3>Izmēģini aptaujas sadaļu</h3><p>Demo uzdevums — tikai saskarnes pārbaudei.</p></div><div class="right"><span class="reward">+10 punkti</span> <button onclick="completeTask(this,10,'Aptaujas sadaļas demo')">Izmēģināt</button></div></article>
-        <article class="task"><div><h3>Apskati spēļu piedāvājumu sadaļu</h3><p>Demo uzdevums — ārējs piedāvājums vēl nav pieslēgts.</p></div><div class="right"><span class="reward">+15 punkti</span> <button onclick="completeTask(this,15,'Spēļu sadaļas demo')">Izmēģināt</button></div></article>
-        <article class="task"><div><h3>Atver atlīdzību noteikumus</h3><p>Demo uzdevums — pārbaudi, kā izskatās uzdevumu saraksts.</p></div><div class="right"><span class="reward">+5 punkti</span> <button onclick="completeTask(this,5,'Noteikumu sadaļas demo')">Izmēģināt</button></div></article>
+  <header>
+    <div class="wrap top">
+      <div class="brand"><div class="mark" aria-hidden="true">R</div><div>REWARD <span>PLATFORM</span></div></div>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#how">How it works</a><a href="#fair-use">Fair use</a><a href="#faq">FAQ</a><a href="#privacy">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">🌍 European project · Pre-launch</div>
+        <h1>Small tasks.<br><em>Clear rewards.</em></h1>
+        <p>We are preparing a European rewards platform where adults can choose optional surveys, games and other partner offers and receive transparent credit for confirmed completions.</p>
+        <div class="hero-note">The service is not live yet. No offers, user accounts or cash payouts are currently available.</div>
       </div>
-      <div class="note">Punkti šajā prototipā ir tikai izmēģinājuma skaitļi. Tie nav īsta nauda un nav izmaksājami.</div>
+      <aside class="hero-card" aria-label="Planned user journey">
+        <h2>How the service is planned to work</h2>
+        <p>Offers will only appear after an advertising partner approves the site and the reward-tracking system is tested.</p>
+        <div class="steps-mini">
+          <div class="mini"><div class="num">1</div><div><strong>Choose an offer</strong><small>Review the task, requirements and any costs before starting.</small></div></div>
+          <div class="mini"><div class="num">2</div><div><strong>Complete it voluntarily</strong><small>Only genuine, eligible completions count.</small></div></div>
+          <div class="mini"><div class="num">3</div><div><strong>Wait for confirmation</strong><small>Rewards are credited only after the partner confirms a conversion.</small></div></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div class="notice" role="status">
+      <div class="symbol" aria-hidden="true">ℹ️</div>
+      <div><b>Pre-launch notice</b>This is an information page only. The offerwall partner has not approved or connected the service yet. Points shown in earlier mock-ups were demonstration values only; there is no real balance and nothing can currently be withdrawn.</div>
+    </div>
+
+    <section class="section" id="about">
+      <div class="section-head"><h2>About the project</h2><p>Our goal is to make rewarded offers easier to understand, with clear task requirements and honest reward tracking.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">🧭</div><h3>Transparent tasks</h3><p>Each future offer should show what a person must do, whether a purchase or subscription is required, and what reward is available.</p></article>
+        <article class="card"><div class="icon">🛡️</div><h3>Privacy-conscious design</h3><p>The planned service will not ask for email passwords, banking passwords or browser session cookies. Account access will use a normal sign-in flow.</p></article>
+        <article class="card"><div class="icon">📊</div><h3>Confirmed rewards</h3><p>A reward will be recorded only after the advertising partner confirms a valid completion. Reversals may apply if a partner later cancels a conversion.</p></article>
+      </div>
     </section>
-    <aside>
-      <section class="panel balance">
-        <div class="muted">Demo bilance</div><div class="amount"><span id="points">0</span> punkti</div><div class="muted">1 punkta vērtība un izmaksu kārtība vēl nav noteikta.</div>
-      </section>
-      <div class="stats">
-        <div class="stat"><span class="muted">Izpildīti demo uzdevumi</span><strong id="completed">0</strong></div>
-        <div class="stat"><span class="muted">Reālā izmaksa</span><strong>Nav pieslēgta</strong></div>
+
+    <section class="section" id="how">
+      <div class="section-head"><h2>How rewards will work</h2><p>The platform is being prepared in stages. These steps describe the intended service, not a feature that is available today.</p></div>
+      <div class="process">
+        <article><div class="step">STEP 01</div><h3>Partner approval</h3><p>An advertising partner reviews the website and approves a placement before real offers are shown.</p></article>
+        <article><div class="step">STEP 02</div><h3>Secure reward tracking</h3><p>A server verifies signed completion notices and prevents duplicate credits. Private integration keys stay on the server, never in the browser.</p></article>
+        <article><div class="step">STEP 03</div><h3>Clear payout rules</h3><p>Before launch, we will publish the reward rate, minimum payout, available methods, processing times and support process.</p></article>
       </div>
-      <section class="panel" style="margin-top:14px">
-        <h2 class="section-title">Pēdējās darbības</h2><div id="history" class="history">Pagaidām darbību nav.</div>
-        <div class="actions"><button class="secondary" onclick="resetDemo()">Atiestatīt demo</button></div>
-      </section>
-    </aside>
-  </div>
-  <div class="warning"><strong>Svarīgi:</strong> šī ir tikai lokāla demonstrācija. Nav pieslēgts reklāmu partneris, lietotāju konti, serveris vai maksājumi. Reālas atlīdzības drīkstēs pievienot tikai pēc partnera apstiprinājuma un skaidriem noteikumiem.</div>
-  <div class="footer">Prototips darbojas šajā pārlūkā. Nekādi kontu dati netiek vākti vai sūtīti.</div>
-</main>
-<script>
-let points=0, completed=0; const history=[];
-function completeTask(btn,value,label){if(btn.disabled)return;btn.disabled=true;btn.textContent='Pārbaudīts';points+=value;completed++;history.unshift(label+' (+'+value+' demo punkti)');document.getElementById('points').textContent=points;document.getElementById('completed').textContent=completed;renderHistory();}
-function renderHistory(){document.getElementById('history').textContent=history.length?history.slice(0,4).join(' • '):'Pagaidām darbību nav.';}
-function resetDemo(){points=0;completed=0;history.length=0;document.getElementById('points').textContent='0';document.getElementById('completed').textContent='0';document.querySelectorAll('.task button').forEach((b)=>{b.disabled=false;b.textContent='Izmēģināt'});renderHistory();}
-</script>
+    </section>
+
+    <section class="section" id="fair-use">
+      <div class="section-head"><h2>Fair use and user protection</h2><p>Rewarded offers are advertising. Users must know when they are viewing an offer and must be able to decide freely whether to take part.</p></div>
+      <div class="cards">
+        <article class="card"><div class="icon">✓</div><h3>Voluntary participation</h3><p>No forced clicks, hidden advertising, misleading claims or guaranteed-income promises.</p></article>
+        <article class="card"><div class="icon">18+</div><h3>Adults only</h3><p>The planned service is intended for adults aged 18 and over. Some partner offers may have additional country or age restrictions.</p></article>
+        <article class="card"><div class="icon">⚖️</div><h3>Honest completion</h3><p>No bots, scripted activity, fake accounts, VPN location manipulation or repeated attempts to claim the same offer unfairly.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="status">
+      <div class="section-head"><h2>Launch status</h2><p>We will update this section as the project moves toward launch.</p></div>
+      <div class="status"><div class="status-left"><div class="status-dot" aria-hidden="true"></div><div><strong>Pre-launch — partner integration pending</strong><small>There is no live offerwall, registration or payout service at this time.</small></div></div><div class="badge">Not live yet</div></div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="section-head"><h2>Frequently asked questions</h2></div>
+      <div class="faq">
+        <details><summary>Can I earn money today?</summary><p>No. The platform is still being prepared. No real offers or cash payouts are available yet.</p></details>
+        <details><summary>Do I need to pay to join?</summary><p>There is no user registration or payment feature on this pre-launch page. Any future offer that requires a purchase, deposit or subscription must clearly say so before a user starts it.</p></details>
+        <details><summary>How will a reward be confirmed?</summary><p>The advertising partner must report a valid completion. A click alone does not count as an earned reward.</p></details>
+        <details><summary>Are earnings guaranteed?</summary><p>No. Offer availability, eligibility and reward amounts depend on the partner, advertiser, country, device and successful completion of each offer.</p></details>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="section-head"><h2>Privacy and terms — pre-launch draft</h2><p>These notices explain the current status of this information page. They are not a substitute for the full legal documents required before user registration or real rewards begin.</p></div>
+      <div class="legal">
+        <details open>
+          <summary>Privacy notice</summary>
+          <p>This pre-launch page has no registration form, user account, offerwall iframe, payment function or analytics/ad tracking script. It does not ask visitors to submit personal information.</p>
+          <p>The website is hosted using GitHub Pages. GitHub may process technical information needed to deliver and secure the site under its own privacy terms. Read the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.</p>
+          <p>Before accounts or partner offers are enabled, this notice will be replaced with a full privacy policy identifying the controller, contact details, data collected, purposes, legal bases, recipients, retention periods and user rights.</p>
+        </details>
+        <details>
+          <summary>Terms of use</summary>
+          <p>This site is an informational pre-launch page only. It does not provide financial services, employment, guaranteed income, live advertising tasks or cash payouts.</p>
+          <p>When the service launches, separate terms will explain eligibility, offer requirements, reward rates, confirmation, reversals, payout thresholds, payment methods, complaints and account closure. No real reward is owed for a demonstration or unconfirmed action.</p>
+          <p>The operator's legal identity, registered/contact address and support contact will be published before the service accepts users or processes reward payments.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div><div class="brand"><div class="mark" aria-hidden="true">R</div><div>REWARD <span>PLATFORM</span></div></div><small>Pre-launch information page. The service is not currently accepting users and is not connected to an advertising partner.</small></div>
+      <p>© 2026 Reward Platform · <a href="#privacy">Privacy and terms</a></p>
+    </div>
+  </footer>
 </body>
 </html>
