@@ -21,6 +21,17 @@
     .faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}.faq details,.legal details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 17px}.faq summary,.legal summary{cursor:pointer;font-weight:750}.faq p,.legal p,.legal li{color:var(--muted);font-size:14px}.faq p{margin:10px 0 0}
     .legal{display:grid;grid-template-columns:1fr 1fr;gap:12px}.legal details{scroll-margin-top:20px}.legal details[open] summary{margin-bottom:10px}.legal ul{padding-left:20px}.legal a{color:#4b3bb4}
     footer{background:#0d1633;color:#d7def4;padding:28px 0}.foot{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap}.foot p{margin:0;color:#aebcdd;font-size:13px}.foot a{color:#d7d0ff}.foot small{display:block;color:#9eacd0;margin-top:8px;max-width:720px}
+    
+.auth-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.auth-form{display:grid;gap:10px}.auth-form label{font-size:13px;font-weight:700;color:var(--muted)}
+.auth-form input{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:10px;font:inherit}
+.auth-form button,.account-box button{border:0;border-radius:10px;padding:11px 15px;background:var(--accent);color:#fff;font-weight:750;cursor:pointer}
+.auth-form button.secondary,.account-box button.secondary{background:#eef0fa;color:var(--navy)}
+.auth-actions{display:flex;gap:9px;flex-wrap:wrap}.auth-message{font-size:14px;color:var(--muted);min-height:22px}
+.account-box{background:#f7f8fd;border:1px solid var(--line);border-radius:14px;padding:16px}
+.points-number{font-size:32px;font-weight:850;color:var(--accent);margin:8px 0}
+@media(max-width:820px){.auth-panel{grid-template-columns:1fr}}
+
     @media(max-width:820px){.hero-grid{grid-template-columns:1fr}.cards,.process{grid-template-columns:1fr}.faq,.legal{grid-template-columns:1fr}.hero{padding:48px 0}.nav{gap:12px}}
   </style>
 </head>
@@ -29,7 +40,7 @@
     <div class="wrap top">
       <div class="brand"><div class="mark" aria-hidden="true">R</div><div>REWARD <span>PLATFORM</span></div></div>
       <nav class="nav" aria-label="Main navigation">
-        <a href="#about">About</a><a href="#how">How it works</a><a href="#fair-use">Fair use</a><a href="#faq">FAQ</a><a href="#privacy">Privacy</a>
+        <a href="#account">Account</a><a href="#about">About</a><a href="#how">How it works</a><a href="#fair-use">Fair use</a><a href="#faq">FAQ</a><a href="#privacy">Privacy</a>
       </nav>
     </div>
   </header>
@@ -57,8 +68,37 @@
   <main class="wrap">
     <div class="notice" role="status">
       <div class="symbol" aria-hidden="true">ℹ️</div>
-      <div><b>Pre-launch notice</b>This is an information page only. The offerwall partner has not approved or connected the service yet. Points shown in earlier mock-ups were demonstration values only; there is no real balance and nothing can currently be withdrawn.</div>
+      <div><b>Pre-launch notice</b>Account registration and a test points balance are available. The offerwall partner has not approved or connected the service; points are not cash and nothing can currently be withdrawn.</div>
     </div>
+
+
+    <section class="section" id="account">
+      <div class="section-head"><h2>Your account</h2><p>Create an account or sign in. Email confirmation may be required.</p></div>
+      <div class="auth-panel">
+        <div>
+          <h3>Register / sign in</h3>
+          <form class="auth-form" id="auth-form">
+            <label for="display-name">Display name (for new accounts)</label>
+            <input id="display-name" type="text" maxlength="60" autocomplete="nickname" placeholder="Your name">
+            <label for="email">Email address</label>
+            <input id="email" type="email" autocomplete="email" required placeholder="you@example.com">
+            <label for="password">Password (at least 8 characters)</label>
+            <input id="password" type="password" minlength="8" autocomplete="current-password" required placeholder="Password">
+            <div class="auth-actions">
+              <button type="button" id="sign-up">Create account</button>
+              <button type="submit" class="secondary">Sign in</button>
+            </div>
+          </form>
+          <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p>
+        </div>
+        <div class="account-box">
+          <strong>Account status</strong>
+          <p id="account-status">You are not signed in.</p>
+          <div id="wallet-area" hidden><strong>Available points</strong><div class="points-number" id="points-balance">0</div><small>Test balance only. Rewards and payouts are not enabled.</small></div>
+          <button type="button" class="secondary" id="sign-out" hidden>Sign out</button>
+        </div>
+      </div>
+    </section>
 
     <section class="section" id="about">
       <div class="section-head"><h2>About the project</h2><p>Our goal is to make rewarded offers easier to understand, with clear task requirements and honest reward tracking.</p></div>
@@ -89,14 +129,14 @@
 
     <section class="section" id="status">
       <div class="section-head"><h2>Launch status</h2><p>We will update this section as the project moves toward launch.</p></div>
-      <div class="status"><div class="status-left"><div class="status-dot" aria-hidden="true"></div><div><strong>Pre-launch — partner integration pending</strong><small>There is no live offerwall, registration or payout service at this time.</small></div></div><div class="badge">Not live yet</div></div>
+      <div class="status"><div class="status-left"><div class="status-dot" aria-hidden="true"></div><div><strong>Pre-launch — partner integration pending</strong><small>Account registration is available for testing. There is no live offerwall or payout service at this time.</small></div></div><div class="badge">Not live yet</div></div>
     </section>
 
     <section class="section" id="faq">
       <div class="section-head"><h2>Frequently asked questions</h2></div>
       <div class="faq">
         <details><summary>Can I earn money today?</summary><p>No. The platform is still being prepared. No real offers or cash payouts are available yet.</p></details>
-        <details><summary>Do I need to pay to join?</summary><p>There is no user registration or payment feature on this pre-launch page. Any future offer that requires a purchase, deposit or subscription must clearly say so before a user starts it.</p></details>
+        <details><summary>Do I need to pay to join?</summary><p>Creating an account is currently free. There is no payment or cash payout feature. Any future offer that requires a purchase, deposit or subscription must clearly say so before a user starts it.</p></details>
         <details><summary>How will a reward be confirmed?</summary><p>The advertising partner must report a valid completion. A click alone does not count as an earned reward.</p></details>
         <details><summary>Are earnings guaranteed?</summary><p>No. Offer availability, eligibility and reward amounts depend on the partner, advertiser, country, device and successful completion of each offer.</p></details>
       </div>
@@ -107,7 +147,7 @@
       <div class="legal">
         <details open>
           <summary>Privacy notice</summary>
-          <p>This pre-launch page has no registration form, user account, offerwall iframe, payment function or analytics/ad tracking script. It does not ask visitors to submit personal information.</p>
+          <p>This pre-launch page provides optional email registration and sign-in through Supabase. Supabase processes account details for authentication. There is no live offerwall, payment function or analytics/ad tracking script.</p>
           <p>The website is hosted using GitHub Pages. GitHub may process technical information needed to deliver and secure the site under its own privacy terms. Read the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub Privacy Statement</a>.</p>
           <p>Before accounts or partner offers are enabled, this notice will be replaced with a full privacy policy identifying the controller, contact details, data collected, purposes, legal bases, recipients, retention periods and user rights.</p>
         </details>
@@ -127,5 +167,50 @@
       <p>© 2026 Reward Platform · <a href="#privacy">Privacy and terms</a></p>
     </div>
   </footer>
+
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+const supabase = createClient(
+  'https://vsgwjmbrfqgammkbesrk.supabase.co',
+  'sb_publishable_iaw4p5NIQuTeT7g9pso-PQ_Pygc8fK0'
+);
+const form=document.getElementById('auth-form');
+const email=document.getElementById('email');
+const password=document.getElementById('password');
+const nameInput=document.getElementById('display-name');
+const message=document.getElementById('auth-message');
+const status=document.getElementById('account-status');
+const wallet=document.getElementById('wallet-area');
+const balance=document.getElementById('points-balance');
+const signOut=document.getElementById('sign-out');
+function say(text,error=false){message.textContent=text;message.style.color=error?'#b42318':'';}
+async function refresh(){
+  const {data:{user}}=await supabase.auth.getUser();
+  if(!user){status.textContent='You are not signed in.';wallet.hidden=true;signOut.hidden=true;return;}
+  status.textContent='Signed in as '+user.email;wallet.hidden=false;signOut.hidden=false;
+  const {data,error}=await supabase.from('wallets').select('points').eq('user_id',user.id).maybeSingle();
+  if(error){balance.textContent='—';say('Signed in, but the points balance could not be loaded. Check table permissions.',true);}
+  else balance.textContent=String(data?.points ?? 0);
+}
+document.getElementById('sign-up').addEventListener('click',async()=>{
+  if(!email.value.trim()||password.value.length<8){say('Enter a valid email and a password with at least 8 characters.',true);return;}
+  const {data,error}=await supabase.auth.signUp({email:email.value.trim(),password:password.value,options:{data:{display_name:nameInput.value.trim()},emailRedirectTo:location.origin+location.pathname}});
+  if(error){say(error.message,true);return;}
+  if(data.session){say('Account created. You are signed in.');await refresh();}
+  else say('Registration received. Check your email and confirm your address before signing in.');
+});
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const {error}=await supabase.auth.signInWithPassword({email:email.value.trim(),password:password.value});
+  if(error)say(error.message,true);else{say('You are signed in.');await refresh();}
+});
+signOut.addEventListener('click',async()=>{
+  const {error}=await supabase.auth.signOut();
+  if(error)say(error.message,true);else{say('You have signed out.');await refresh();}
+});
+supabase.auth.onAuthStateChange(()=>refresh());
+await refresh();
+</script>
+
 </body>
 </html>
