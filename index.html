@@ -309,14 +309,18 @@ document.getElementById('recovery-form').addEventListener('submit', async (event
 openOffers.addEventListener('click', async () => {
   openOffers.disabled = true;
   openOffers.textContent = 'Opening offers…';
+
   try {
-    const { data, error } = await supabase.functions.invoke('offerwall-link');
+    const { data, error } = await supabase.functions.invoke('offerwall-gg-link');
     if (error) throw error;
     if (!data?.url) throw new Error('The offerwall link was not returned.');
+
     const offerUrl = new URL(data.url);
-    if (offerUrl.protocol !== 'https:' || offerUrl.hostname !== 'wall.moonetix.com') {
+
+    if (offerUrl.protocol !== 'https:' || offerUrl.hostname !== 'offerwall.gg') {
       throw new Error('The returned offer link did not pass the security check.');
     }
+
     window.location.assign(offerUrl.toString());
   } catch (error) {
     say('Could not open offers: ' + (error.message || 'Please try again.'), true);
