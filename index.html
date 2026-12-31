@@ -51,7 +51,7 @@ footer{background:rgba(10,5,24,.94);border-top:1px solid rgba(255,207,102,.25);c
 .auth-form input::placeholder{color:#c4afcf}
 .auth-form button,.account-box button{border:1px solid rgba(255,220,150,.25);border-radius:10px;padding:11px 15px;background:linear-gradient(135deg,#a83bc4,#7131a0);color:#fff;font-weight:750}
 .auth-form button.secondary,.account-box button.secondary{background:#f0d9ff;color:#321444}
-.auth-actions,.account-actions{display:flex;gap:9px;flex-wrap:wrap}.auth-message{font-size:14px;color:#eadcf5;min-height:22px}
+.auth-actions,.account-actions{display:flex;gap:9px;flex-wrap:wrap}.auth-message{font-size:14px;color:#eadcf5;min-height:22px}\n.text-button{border:0;background:none;color:#ffd36e;padding:0;text-decoration:underline;font-weight:750}.text-button:hover{color:#fff1d2}
 .account-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.20);border-radius:16px;padding:20px;color:#fff}
 .account-box p,.account-box small{color:#e2dafa}.points-number{font-size:36px;font-weight:850;color:#ffd36e;margin:8px 0}
 .account-actions{margin-top:14px}.account-box button.offer-button{background:linear-gradient(135deg,#e2a72e,#b87918);color:#26133b}
@@ -83,21 +83,30 @@ button:disabled{opacity:.6;cursor:wait}
 <main class="wrap">
 <div class="notice" role="status"><div class="symbol" aria-hidden="true">ℹ️</div><div><b>Pre-launch notice</b>Account registration and a test points balance are available. The offerwall partner has not approved or connected the service; points are not cash and nothing can currently be withdrawn.</div></div>
 
-<section class="section" id="account"><div class="section-head"><h2>Your account</h2><p>Create an account or sign in. Email confirmation may be required.</p></div>
-<div class="auth-panel"><div><h3>Register / sign in</h3>
+<section class="section" id="account"><div class="section-head"><h2>Your account</h2><p>Create a new account or sign in to an existing one.</p></div>
+<div class="auth-panel"><div>
+<h3 id="auth-heading">Create your account</h3>
 <form class="auth-form" id="auth-form">
-<label for="display-name">Display name (for new accounts)</label><input id="display-name" type="text" maxlength="60" autocomplete="nickname" placeholder="Your name">
-<label for="email">Email address</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com">
-  <label for="password">Password (at least 8 characters)</label><input id="password" type="password" minlength="8" autocomplete="current-password" required placeholder="Password">
-  <label class="consent">
-  <input type="checkbox" id="legal-consent" required>
+<div id="register-fields">
+<label for="display-name">Display name</label><input id="display-name" type="text" maxlength="60" autocomplete="nickname" placeholder="Your name">
+<label class="consent">
+  <input type="checkbox" id="legal-consent">
   I agree to the
   <a href="terms.html" target="_blank" rel="noopener">Terms of Service</a>
   and acknowledge the
   <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>
 </label>
-<div class="auth-actions"><button type="button" id="sign-up">Create account</button><button type="submit" class="secondary">Sign in</button><button type="button" class="secondary" id="forgot-password">Forgot password?</button></div>
+</div>
+<label for="email">Email address</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com">
+<label for="password">Password (at least 8 characters)</label><input id="password" type="password" minlength="8" autocomplete="new-password" required placeholder="Password">
+<div class="auth-actions">
+<button type="button" id="sign-up">Create account</button>
+<button type="submit" class="secondary" id="sign-in" hidden>Sign in</button>
+<button type="button" class="secondary" id="forgot-password" hidden>Forgot password?</button>
+</div>
 </form>
+<p id="auth-switch" style="margin:14px 0 0;color:#eadcf5;font-size:14px;">Already have an account? <button type="button" id="show-sign-in" class="text-button">Sign in</button></p>
+<p id="auth-switch-register" hidden style="margin:14px 0 0;color:#eadcf5;font-size:14px;">New here? <button type="button" id="show-register" class="text-button">Create an account</button></p>
 <div class="recovery-box" id="recovery-box" hidden><h4>Set a new password</h4>
 <form class="auth-form" id="recovery-form">
 <label for="new-password">New password (at least 8 characters)</label><input id="new-password" type="password" minlength="8" autocomplete="new-password" required placeholder="New password">
@@ -203,7 +212,35 @@ async function refresh() {
   }
 }
 
+const registerFields = document.getElementById('register-fields');
+const authHeading = document.getElementById('auth-heading');
+const signInButton = document.getElementById('sign-in');
+const authSwitch = document.getElementById('auth-switch');
+const authSwitchRegister = document.getElementById('auth-switch-register');
+
+function setAuthMode(mode) {
+  const registering = mode === 'register';
+  registerFields.hidden = !registering;
+  document.getElementById('sign-up').hidden = !registering;
+  signInButton.hidden = registering;
+  document.getElementById('forgot-password').hidden = registering;
+  authSwitch.hidden = !registering;
+  authSwitchRegister.hidden = registering;
+  authHeading.textContent = registering ? 'Create your account' : 'Welcome back';
+  password.autocomplete = registering ? 'new-password' : 'current-password';
+  say('');
+}
+
+document.getElementById('show-sign-in').addEventListener('click', () => setAuthMode('login'));
+document.getElementById('show-register').addEventListener('click', () => setAuthMode('register'));
+
 document.getElementById('sign-up').addEventListener('click', async () => {
+  const consent = document.getElementById('legal-consent');
+  if (!consent.checked) {
+    say('Please agree to the Terms of Service and Privacy Policy before creating an account.', true);
+    consent.focus();
+    return;
+  }
   if (!email.value.trim() || password.value.length < 8) {
     say('Enter a valid email and a password with at least 8 characters.', true);
     return;
@@ -224,6 +261,10 @@ document.getElementById('sign-up').addEventListener('click', async () => {
 
 form.addEventListener('submit', async (event) => {
   event.preventDefault();
+  if (!email.value.trim() || !password.value) {
+    say('Enter your email address and password.', true);
+    return;
+  }
   const { error } = await supabase.auth.signInWithPassword({ email: email.value.trim(), password: password.value });
   if (error) say(error.message, true);
   else {
@@ -231,6 +272,8 @@ form.addEventListener('submit', async (event) => {
     await refresh();
   }
 });
+
+setAuthMode('register');
 
 document.getElementById('forgot-password').addEventListener('click', async () => {
   const address = email.value.trim();
