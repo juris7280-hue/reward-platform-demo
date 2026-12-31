@@ -87,7 +87,14 @@ button:disabled{opacity:.6;cursor:wait}
 <form class="auth-form" id="auth-form">
 <label for="display-name">Display name (for new accounts)</label><input id="display-name" type="text" maxlength="60" autocomplete="nickname" placeholder="Your name">
 <label for="email">Email address</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com">
-<label for="password">Password (at least 8 characters)</label><input id="password" type="password" minlength="8" autocomplete="current-password" required placeholder="Password">
+  <label for="password">Password (at least 8 characters)</label><input id="password" type="password" minlength="8" autocomplete="current-password" required placeholder="Password">
+  <label class="consent">
+  <input type="checkbox" id="legal-consent" required>
+  I agree to the
+  <a href="terms.html" target="_blank" rel="noopener">Terms of Service</a>
+  and acknowledge the
+  <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>
+</label>
 <div class="auth-actions"><button type="button" id="sign-up">Create account</button><button type="submit" class="secondary">Sign in</button><button type="button" class="secondary" id="forgot-password">Forgot password?</button></div>
 </form>
 <div class="recovery-box" id="recovery-box" hidden><h4>Set a new password</h4>
