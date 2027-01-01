@@ -45,7 +45,7 @@ p{color:#e1d5ed;max-width:650px}
 import { createI18n } from "./i18n.js";
 import { mountLanguageSelector } from "./language-selector.js";
 
-const i18n = createI18n();
+const i18n = createI18n({ basePath: "." });
 const keys = {
   eyebrow: "hero.eyebrow",
   headline: "hero.title",
