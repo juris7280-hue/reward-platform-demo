@@ -151,7 +151,7 @@
       },
       {
         "type": "p",
-        "text": "Juris Kapkovics Am Thomelt-Grund 13 04603 Nobitz Germany"
+        "text": "Juris Kapkovics | Am Thomelt-Grund 13 | 04603 Nobitz | Germany"
       },
       {
         "type": "p",
@@ -166,6 +166,26 @@
         "text": "Depending on the features you use, the following categories may be processed:"
       },
       {
+        "type": "li",
+        "text": "Account data: email address, account identifier, display name and authentication records required to create and secure an account."
+      },
+      {
+        "type": "li",
+        "text": "Wallet and reward records: user identifier, points balance, reward amount, offer or survey name and identifier, partner name, transaction identifier, transaction status, timestamps and reversal information."
+      },
+      {
+        "type": "li",
+        "text": "Technical and security data: IP address, browser and device information, log data and security signals, where collected by the website host, authentication provider or partner."
+      },
+      {
+        "type": "li",
+        "text": "Partner-offer data: information about an offer or survey opened or completed, eligibility and completion status, and identifiers needed to attribute and verify a reward."
+      },
+      {
+        "type": "li",
+        "text": "Support communications: information you choose to provide when contacting us."
+      },
+      {
         "type": "p",
         "text": "Please do not send passwords, payment-card details or other sensitive information in support messages."
       },
@@ -178,6 +198,22 @@
         "text": "We process personal data only where a valid legal basis applies. Depending on the feature and circumstances, this may include:"
       },
       {
+        "type": "li",
+        "text": "taking steps at your request and providing account or platform functions (GDPR Article 6(1)(b));"
+      },
+      {
+        "type": "li",
+        "text": "operating, securing and troubleshooting the website and preventing fraud or duplicate reward claims, where our legitimate interests do not override your rights (Article 6(1)(f));"
+      },
+      {
+        "type": "li",
+        "text": "complying with legal obligations (Article 6(1)(c));"
+      },
+      {
+        "type": "li",
+        "text": "consent, where consent is required, including for non-essential cookies or similar technologies (Article 6(1)(a))."
+      },
+      {
         "type": "p",
         "text": "Where processing relies on consent, you may withdraw it at any time. Withdrawal does not affect processing carried out lawfully before withdrawal."
       },
@@ -188,6 +224,14 @@
       {
         "type": "p",
         "text": "The website is hosted through GitHub Pages. Account authentication and related account functions use Supabase. These providers may process technical or account information to provide, maintain and secure their services, subject to their own terms and privacy information."
+      },
+      {
+        "type": "li",
+        "text": "Supabase Privacy Policy"
+      },
+      {
+        "type": "li",
+        "text": "GitHub Privacy Statement"
       },
       {
         "type": "h2",
@@ -248,6 +292,34 @@
       {
         "type": "p",
         "text": "Subject to the conditions and exceptions in the GDPR, you may have the right to:"
+      },
+      {
+        "type": "li",
+        "text": "request access to your personal data;"
+      },
+      {
+        "type": "li",
+        "text": "request correction or deletion;"
+      },
+      {
+        "type": "li",
+        "text": "request restriction of processing;"
+      },
+      {
+        "type": "li",
+        "text": "object to processing based on legitimate interests;"
+      },
+      {
+        "type": "li",
+        "text": "receive data you provided in a portable format, where applicable;"
+      },
+      {
+        "type": "li",
+        "text": "withdraw consent where processing is based on consent;"
+      },
+      {
+        "type": "li",
+        "text": "lodge a complaint with a competent data protection supervisory authority."
       },
       {
         "type": "p",
