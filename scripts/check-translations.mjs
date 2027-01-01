@@ -8,7 +8,7 @@ import { readFile } from "node:fs/promises";
 const locales = ["en", "de", "lv", "ru", "lt", "et", "pl"];
 
 function placeholders(value) {
-  return [...String(value).matchAll(/\\{([a-zA-Z0-9_]+)\\}/g)]
+  return [...String(value).matchAll(new RegExp("{([a-zA-Z0-9_]+)}", "g"))]
     .map((match) => match[1])
     .sort()
     .join(",");
