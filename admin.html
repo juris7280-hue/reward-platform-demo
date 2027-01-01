@@ -78,7 +78,7 @@ async function load(){
   ['events','moonetix_events','transaction_id,user_id,reward_points,reversed_points,event_status,created_at'],
   ['debts','theoremreach_debts','user_id,debt_points,updated_at']
  ];
- const results=await Promise.all(specs.map(async ([key,tableName,columns])=>({key,...await supabase.from(tableName).select(columns).order('created_at',{ascending:false}).limit(500)})));
+ const results=await Promise.all(specs.map(async ([key,tableName,columns])=>({key,...await supabase.from(tableName).select(columns).limit(500)})));
  for(const r of results){if(r.error){console.warn(r.key,r.error.message);cache[r.key]=[]}else cache[r.key]=r.data||[]}
  $('m-users').textContent=cache.profiles.length;$('m-wallets').textContent=cache.wallets.length;$('m-payouts').textContent=cache.payouts.length;$('m-events').textContent=cache.events.length;
  table('users-table',['ID','Vārds','Valsts','Loma','Izveidots'],cache.profiles.map(x=>[x.id,x.display_name,x.country,x.role,x.created_at]));
