@@ -1,0 +1,366 @@
+{
+  "locale": "lt",
+  "translation_notice": "Informacinis vertimas. Angliškas tekstas yra atskaitos versija. Prieš paleidimą kiekvieną vertimą būtina teisiškai patikrinti.",
+  "terms": {
+    "source_file": "terms.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Paslaugų teikimo sąlygos"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — Europos atlygis, skaidriai"
+      },
+      {
+        "type": "p",
+        "text": "Paskutinį kartą atnaujinta: 2026 m. gruodžio 30 d."
+      },
+      {
+        "type": "h2",
+        "text": "1. Apie Reward Platform"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform yra prieš oficialų paleidimą kuriama interneto svetainė, skirta teikti naudotojams informaciją apie internetines atlygio galimybes ir partnerių pasiūlymus."
+      },
+      {
+        "type": "h2",
+        "text": "2. Svetainės operatorius"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics"
+      },
+      {
+        "type": "p",
+        "text": "El. paštas: info@rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Svetainė: rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Papildoma teisinė informacija pateikiama mūsų Impressum puslapyje."
+      },
+      {
+        "type": "h2",
+        "text": "3. Dabartinė svetainės būsena"
+      },
+      {
+        "type": "p",
+        "text": "Šiuo metu svetainė kuriama. Partnerių pasiūlymai, atlygio kreditai ir mokėjimo funkcijos dar neprieinami. Šiuo metu jokie atlygiai ar mokėjimai negarantuojami."
+      },
+      {
+        "type": "h2",
+        "text": "4. Naudotojų paskyros"
+      },
+      {
+        "type": "p",
+        "text": "Pasirinktinė paskyros registracija ir prisijungimas gali būti teikiami naudojant Supabase. Naudotojai atsako už savo prisijungimo duomenų saugumą ir tikslios informacijos pateikimą."
+      },
+      {
+        "type": "h2",
+        "text": "5. Partnerių pasiūlymai ir atlygiai"
+      },
+      {
+        "type": "p",
+        "text": "Kai partnerių pasiūlymai taps prieinami, jiems bus taikomos atitinkamos partnerių sąlygos. Teisė gauti atlygį ir jo patvirtinimas gali priklausyti nuo partnerio atliekamos patikros."
+      },
+      {
+        "type": "h2",
+        "text": "6. Draudžiama veikla"
+      },
+      {
+        "type": "p",
+        "text": "Naudotojams draudžiama manipuliuoti atlygio sistemomis, teikti apgaulingą informaciją, kurti dirbtinį aktyvumą arba trukdyti svetainės saugumui ir veikimui."
+      },
+      {
+        "type": "h2",
+        "text": "7. Trečiųjų šalių paslaugos"
+      },
+      {
+        "type": "p",
+        "text": "Svetainėje gali būti naudojamos trečiųjų šalių prieglobos, autentifikavimo ir partnerių pasiūlymų paslaugos. Šios paslaugos gali turėti savo naudojimo sąlygas ir privatumo politikas."
+      },
+      {
+        "type": "h2",
+        "text": "8. Prieinamumas ir pakeitimai"
+      },
+      {
+        "type": "p",
+        "text": "Galime atnaujinti, laikinai sustabdyti arba nutraukti svetainės funkcijų teikimą. Šios sąlygos gali būti atnaujinamos plėtojant platformą."
+      },
+      {
+        "type": "h2",
+        "text": "9. Atsakomybė"
+      },
+      {
+        "type": "p",
+        "text": "Nė viena šių sąlygų nuostata neriboja atsakomybės, kai toks ribojimas draudžiamas pagal taikytinus teisės aktus arba pažeistų privalomas vartotojų teises."
+      },
+      {
+        "type": "h2",
+        "text": "10. Taikytina teisė"
+      },
+      {
+        "type": "p",
+        "text": "Taikoma Vokietijos ir Europos Sąjungos teisė, nepažeidžiant privalomų vartotojų apsaugos teisių."
+      },
+      {
+        "type": "h2",
+        "text": "11. Kontaktai"
+      },
+      {
+        "type": "p",
+        "text": "Jei turite klausimų, susisiekite el. paštu info@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Grįžti į Reward Platform"
+      }
+    ]
+  },
+  "privacy": {
+    "source_file": "datenschutz.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Privatumo politika"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — Europos atlygis, skaidriai"
+      },
+      {
+        "type": "p",
+        "text": "Paskutinį kartą atnaujinta: 2027 m. sausio 1 d."
+      },
+      {
+        "type": "p",
+        "text": "Svarbu: Reward Platform ruošiama paleidimui. Kai kurie paskyrų ir partnerių integravimo komponentai yra testuojami. Partnerio puslapio ar bandomosios integracijos prieinamumas nereiškia, kad galima išsiimti pinigus arba kad atlygio paslauga jau visiškai paleista. Šiame pranešime aprašomas dabartinei svetainei žinomas planuojamas arba vykdomas duomenų tvarkymas. Jis turi būti peržiūrėtas ir papildytas, kai bus galutinai nustatyti paslaugų teikėjai, funkcijos ir veiklos tvarka."
+      },
+      {
+        "type": "h2",
+        "text": "1. Duomenų valdytojas ir kontaktai"
+      },
+      {
+        "type": "p",
+        "text": "Už Reward Platform tvarkomus asmens duomenis atsakingas duomenų valdytojas:"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics | Am Thomelt-Grund 13 | 04603 Nobitz | Vokietija"
+      },
+      {
+        "type": "p",
+        "text": "Privatumo klausimais: info@rewardplatform.eu"
+      },
+      {
+        "type": "h2",
+        "text": "2. Asmens duomenys, kurie gali būti tvarkomi"
+      },
+      {
+        "type": "p",
+        "text": "Atsižvelgiant į jūsų naudojamas funkcijas, gali būti tvarkomos šios duomenų kategorijos:"
+      },
+      {
+        "type": "li",
+        "text": "Paskyros duomenys: el. pašto adresas, paskyros identifikatorius, rodomas vardas ir autentifikavimo įrašai, reikalingi paskyrai sukurti ir apsaugoti."
+      },
+      {
+        "type": "li",
+        "text": "Piniginės ir atlygio įrašai: naudotojo identifikatorius, taškų likutis, atlygio suma, pasiūlymo arba apklausos pavadinimas ir identifikatorius, partnerio pavadinimas, operacijos identifikatorius, operacijos būsena, laiko žymos ir atšaukimo informacija."
+      },
+      {
+        "type": "li",
+        "text": "Techniniai ir saugumo duomenys: IP adresas, naršyklės ir įrenginio informacija, žurnalų duomenys ir saugumo signalai, jei juos renka svetainės prieglobos, autentifikavimo paslaugų teikėjas arba partneris."
+      },
+      {
+        "type": "li",
+        "text": "Partnerių pasiūlymų duomenys: informacija apie atidarytą arba įvykdytą pasiūlymą ar apklausą, tinkamumo ir įvykdymo būsena bei identifikatoriai, reikalingi atlygiui priskirti ir patikrinti."
+      },
+      {
+        "type": "li",
+        "text": "Pagalbos komunikacija: informacija, kurią nusprendžiate pateikti susisiekdami su mumis."
+      },
+      {
+        "type": "p",
+        "text": "Prašome pagalbos pranešimuose nesiųsti slaptažodžių, mokėjimo kortelių duomenų ar kitos jautrios informacijos."
+      },
+      {
+        "type": "h2",
+        "text": "3. Kodėl tvarkome duomenis ir teisiniai pagrindai"
+      },
+      {
+        "type": "p",
+        "text": "Asmens duomenis tvarkome tik tada, kai taikomas galiojantis teisinis pagrindas. Atsižvelgiant į funkciją ir aplinkybes, tai gali būti:"
+      },
+      {
+        "type": "li",
+        "text": "veiksmai jūsų prašymu ir paskyros ar platformos funkcijų teikimas (BDAR 6 straipsnio 1 dalies b punktas);"
+      },
+      {
+        "type": "li",
+        "text": "svetainės veikimas, apsauga ir trikčių šalinimas, sukčiavimo ar pakartotinių atlygio prašymų prevencija, kai mūsų teisėti interesai nėra viršesni už jūsų teises (6 straipsnio 1 dalies f punktas);"
+      },
+      {
+        "type": "li",
+        "text": "teisinių prievolių vykdymas (6 straipsnio 1 dalies c punktas);"
+      },
+      {
+        "type": "li",
+        "text": "sutikimas, kai jis būtinas, įskaitant nebūtinuosius slapukus ar panašias technologijas (6 straipsnio 1 dalies a punktas)."
+      },
+      {
+        "type": "p",
+        "text": "Kai duomenų tvarkymas grindžiamas sutikimu, galite jį bet kada atšaukti. Atšaukimas neturi įtakos iki jo teisėtai atlikto duomenų tvarkymo teisėtumui."
+      },
+      {
+        "type": "h2",
+        "text": "4. Paskyrų autentifikavimas ir priegloba"
+      },
+      {
+        "type": "p",
+        "text": "Svetainė talpinama naudojant GitHub Pages. Paskyrų autentifikavimui ir susijusioms paskyrų funkcijoms naudojama Supabase. Šie paslaugų teikėjai gali tvarkyti techninę arba paskyros informaciją, kad teiktų, prižiūrėtų ir apsaugotų savo paslaugas pagal savo sąlygas ir privatumo informaciją."
+      },
+      {
+        "type": "li",
+        "text": "Supabase privatumo politika"
+      },
+      {
+        "type": "li",
+        "text": "GitHub privatumo pareiškimas"
+      },
+      {
+        "type": "h2",
+        "text": "5. Atlygio ir apklausų partneriai"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform kuria integracijas su trečiųjų šalių pasiūlymų ir apklausų teikėjais. Tarp jų yra Offerwall.GG ir Moonetix. Kiti teikėjai gali būti įtraukti tik peržiūrėjus jų integravimo ir patvirtinimo reikalavimus. Kai kurios partnerių paslaugos gali būti atidaromos partnerio valdomame puslapyje, o ne tiesiogiai Reward Platform."
+      },
+      {
+        "type": "p",
+        "text": "Jei nusprendžiate naudotis partnerio pasiūlymu, partneris gali gauti identifikatorius ir techninę informaciją, reikalingą pasiūlymui rodyti, tinkamumui tikrinti, piktnaudžiavimui nustatyti ir įvykdymui pranešti. Reward Platform gali gauti postback arba operacijos pranešimą, kuriame gali būti naudotojo nuoroda, operacijos nuoroda, pasiūlymo pavadinimas, atlygio suma ir būsena. Ši informacija naudojama atlygiams priskirti, patikrinti, įskaityti arba panaikinti, taip pat pasikartojantiems ar apgaulingiems prašymams išvengti."
+      },
+      {
+        "type": "p",
+        "text": "Partnerių paslaugų teikėjai gali būti nepriklausomi duomenų valdytojai, kai duomenis renka tiesiogiai per savo paslaugas. Tokiam tvarkymui taikomi jų privatumo pranešimai. Prieš dalyvaudami peržiūrėkite partnerio privatumo informaciją. Reward Platform nekontroliuoja partnerio savarankiško duomenų tvarkymo ar saugojimo praktikos."
+      },
+      {
+        "type": "p",
+        "text": "Šį skyrių papildysime atitinkamų paslaugų teikėjų tapatybe, tikslais, duomenų srautais ir nuorodomis į jų privatumo pranešimus, kai kiekvienas partneris bus patvirtintas ir aktyvuotas."
+      },
+      {
+        "type": "h2",
+        "text": "6. Slapukai, analitika ir reklama"
+      },
+      {
+        "type": "p",
+        "text": "Svetainėje gali būti naudojama tik būtinai reikalinga naršyklės saugykla arba panašios technologijos autentifikavimui, sesijų valdymui ir saugumui. Trečiųjų šalių partnerių puslapiuose pagal jų privatumo pranešimus gali būti naudojami jų slapukai, pikseliai ar priskyrimo technologijos. Netvirtiname, kad partnerių puslapiuose nėra sekimo."
+      },
+      {
+        "type": "p",
+        "text": "Nebūtinieji slapukai ar panašios technologijos bus naudojami tik gavus reikiamą sutikimą. Ši politika bus atnaujinta, jei bus įdiegtos analitikos ar papildomos reklamos technologijos."
+      },
+      {
+        "type": "h2",
+        "text": "7. Duomenų gavėjai ir tarptautinis perdavimas"
+      },
+      {
+        "type": "p",
+        "text": "Duomenys gali būti atskleisti pirmiau aprašytiems prieglobos, autentifikavimo, infrastruktūros ir atlygio partneriams, kai tai būtina atitinkamai paslaugai. Duomenys taip pat gali būti atskleisti, kai to reikalauja įstatymai arba kai tai būtina naudotojų ir platformos teisėms, saugumui bei vientisumui apsaugoti."
+      },
+      {
+        "type": "p",
+        "text": "Kai kurie teikėjai gali tvarkyti duomenis už Europos ekonominės erdvės ribų. Tokiu atveju teikėjas ir duomenų valdytojas turi remtis taikomu BDAR duomenų perdavimo mechanizmu, pavyzdžiui, sprendimu dėl tinkamumo arba tinkamomis apsaugos priemonėmis. Reikia peržiūrėti konkrečiai naudojamai paslaugai taikomus teikėjo dokumentus."
+      },
+      {
+        "type": "h2",
+        "text": "8. Duomenų saugojimas"
+      },
+      {
+        "type": "p",
+        "text": "Asmens duomenis saugome tik tiek, kiek reikia šioje politikoje aprašytiems tikslams, įskaitant paskyros veikimą, atlygio apskaitą, ginčų nagrinėjimą, saugumą ir taikomų teisinių prievolių vykdymą. Saugojimo laikotarpiai priklauso nuo įrašo tipo ir atitinkamų teisinių ar veiklos reikalavimų. Partnerių paslaugų teikėjai jų renkamiems duomenims gali taikyti savo saugojimo laikotarpius."
+      },
+      {
+        "type": "h2",
+        "text": "9. Jūsų teisės"
+      },
+      {
+        "type": "p",
+        "text": "Atsižvelgiant į BDAR sąlygas ir išimtis, galite turėti teisę:"
+      },
+      {
+        "type": "li",
+        "text": "prašyti susipažinti su savo asmens duomenimis;"
+      },
+      {
+        "type": "li",
+        "text": "prašyti ištaisyti arba ištrinti duomenis;"
+      },
+      {
+        "type": "li",
+        "text": "prašyti apriboti duomenų tvarkymą;"
+      },
+      {
+        "type": "li",
+        "text": "nesutikti su tvarkymu, grindžiamu teisėtais interesais;"
+      },
+      {
+        "type": "li",
+        "text": "gauti jūsų pateiktus duomenis perkeliama forma, kai tai taikoma;"
+      },
+      {
+        "type": "li",
+        "text": "atšaukti sutikimą, kai tvarkymas grindžiamas sutikimu;"
+      },
+      {
+        "type": "li",
+        "text": "pateikti skundą kompetentingai duomenų apsaugos priežiūros institucijai."
+      },
+      {
+        "type": "p",
+        "text": "Norėdami pasinaudoti savo teisėmis, susisiekite info@rewardplatform.eu. Taip pat galite kreiptis į duomenų apsaugos instituciją, kompetentingą pagal jūsų gyvenamąją vietą arba duomenų valdytojo buveinę."
+      },
+      {
+        "type": "h2",
+        "text": "10. Saugumas"
+      },
+      {
+        "type": "p",
+        "text": "Taikome technines ir organizacines priemones, skirtas asmens duomenims apsaugoti. Negalima garantuoti visiško svetainės ar elektroninio perdavimo saugumo. Naudokite unikalų slaptažodį ir laikykite paskyros prisijungimo duomenis konfidencialiai."
+      },
+      {
+        "type": "h2",
+        "text": "11. Vaikų privatumas"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform skirta suaugusiesiems nuo 18 metų. Sąmoningai nesiekiame teikti paskyrų vaikams. Kai kuriems partnerių pasiūlymams gali būti taikomi papildomi amžiaus arba šalies apribojimai."
+      },
+      {
+        "type": "h2",
+        "text": "12. Šios politikos pakeitimai"
+      },
+      {
+        "type": "p",
+        "text": "Ši politika gali būti atnaujinama pasikeitus funkcijoms, partneriams, duomenų srautams arba teisiniams reikalavimams. Viršuje nurodyta data rodo, kada ši politika paskutinį kartą atnaujinta. Apie esminius pakeitimus, kai tinkama, bus pranešama svetainėje."
+      },
+      {
+        "type": "h2",
+        "text": "13. Kontaktai"
+      },
+      {
+        "type": "p",
+        "text": "Dėl privatumo klausimų ar prašymų susisiekite su duomenų valdytoju adresu info@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Grįžti į Reward Platform"
+      }
+    ]
+  }
+}
