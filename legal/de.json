@@ -1,0 +1,366 @@
+{
+  "locale": "de",
+  "translation_notice": "Informative Übersetzung. Die englische Ausgangsfassung ist der Referenztext. Vor dem Start muss jede Übersetzung rechtlich geprüft werden.",
+  "terms": {
+    "source_file": "terms.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Allgemeine Nutzungsbedingungen"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — Europäische Prämien, transparent"
+      },
+      {
+        "type": "p",
+        "text": "Zuletzt aktualisiert: 30. Dezember 2026"
+      },
+      {
+        "type": "h2",
+        "text": "1. Über Reward Platform"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform ist eine Website vor dem offiziellen Start, die entwickelt wird, um Nutzern Informationen über Online-Prämienmöglichkeiten und Partnerangebote bereitzustellen."
+      },
+      {
+        "type": "h2",
+        "text": "2. Websitebetreiber"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics"
+      },
+      {
+        "type": "p",
+        "text": "E-Mail: info@rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Website: rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Weitere rechtliche Informationen finden Sie auf unserer Impressum-Seite."
+      },
+      {
+        "type": "h2",
+        "text": "3. Aktueller Website-Status"
+      },
+      {
+        "type": "p",
+        "text": "Die Website befindet sich derzeit in Entwicklung. Partnerangebote, Prämiengutschriften und Zahlungsfunktionen sind noch nicht verfügbar. Prämien oder Zahlungen werden derzeit nicht garantiert."
+      },
+      {
+        "type": "h2",
+        "text": "4. Nutzerkonten"
+      },
+      {
+        "type": "p",
+        "text": "Eine optionale Kontoregistrierung und Anmeldung kann über Supabase bereitgestellt werden. Nutzer sind dafür verantwortlich, ihre Anmeldedaten sicher aufzubewahren und korrekte Informationen anzugeben."
+      },
+      {
+        "type": "h2",
+        "text": "5. Partnerangebote und Prämien"
+      },
+      {
+        "type": "p",
+        "text": "Sobald Partnerangebote verfügbar sind, gelten die jeweiligen Bedingungen des Partners. Die Berechtigung für eine Prämie und deren Genehmigung können vom Prüfverfahren des Partners abhängen."
+      },
+      {
+        "type": "h2",
+        "text": "6. Unzulässige Aktivitäten"
+      },
+      {
+        "type": "p",
+        "text": "Nutzer dürfen Prämiensysteme nicht manipulieren, keine betrügerischen Angaben machen, keine künstlichen Aktivitäten erzeugen und die Sicherheit oder den Betrieb der Website nicht beeinträchtigen."
+      },
+      {
+        "type": "h2",
+        "text": "7. Dienste Dritter"
+      },
+      {
+        "type": "p",
+        "text": "Die Website kann Dienste Dritter für Hosting, Authentifizierung und Partnerangebote nutzen. Für diese Dienste können eigene Nutzungsbedingungen und Datenschutzerklärungen gelten."
+      },
+      {
+        "type": "h2",
+        "text": "8. Verfügbarkeit und Änderungen"
+      },
+      {
+        "type": "p",
+        "text": "Wir können Website-Funktionen aktualisieren, aussetzen oder einstellen. Diese Bedingungen können im Zuge der Weiterentwicklung der Plattform aktualisiert werden."
+      },
+      {
+        "type": "h2",
+        "text": "9. Haftung"
+      },
+      {
+        "type": "p",
+        "text": "Nichts in diesen Bedingungen beschränkt die Haftung, soweit eine solche Beschränkung nach geltendem Recht unzulässig ist oder zwingende Verbraucherrechte beeinträchtigt."
+      },
+      {
+        "type": "h2",
+        "text": "10. Anwendbares Recht"
+      },
+      {
+        "type": "p",
+        "text": "Es gilt das anwendbare Recht Deutschlands und der Europäischen Union, unbeschadet zwingender Verbraucherrechte."
+      },
+      {
+        "type": "h2",
+        "text": "11. Kontakt"
+      },
+      {
+        "type": "p",
+        "text": "Bei Fragen kontaktieren Sie uns unter info@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Zurück zu Reward Platform"
+      }
+    ]
+  },
+  "privacy": {
+    "source_file": "datenschutz.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Datenschutzerklärung"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — Europäische Prämien, transparent"
+      },
+      {
+        "type": "p",
+        "text": "Zuletzt aktualisiert: 1. Januar 2027"
+      },
+      {
+        "type": "p",
+        "text": "Wichtig: Reward Platform wird auf den Start vorbereitet. Einige Konto- und Partnerintegrationskomponenten werden getestet. Die Verfügbarkeit einer Partnerseite oder einer Testintegration bedeutet nicht, dass Barauszahlungen oder ein vollständig gestarteter Prämiendienst verfügbar sind. Dieser Hinweis beschreibt die Verarbeitung, die für die aktuelle Website bekannt ist oder geplant wird. Er muss überprüft und ergänzt werden, sobald Anbieter, Funktionen und betriebliche Abläufe endgültig festgelegt sind."
+      },
+      {
+        "type": "h2",
+        "text": "1. Verantwortlicher und Kontakt"
+      },
+      {
+        "type": "p",
+        "text": "Der für die bei Reward Platform verarbeiteten personenbezogenen Daten Verantwortliche ist:"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics | Am Thomelt-Grund 13 | 04603 Nobitz | Deutschland"
+      },
+      {
+        "type": "p",
+        "text": "Datenschutzkontakt: info@rewardplatform.eu"
+      },
+      {
+        "type": "h2",
+        "text": "2. Möglicherweise verarbeitete personenbezogene Daten"
+      },
+      {
+        "type": "p",
+        "text": "Je nach den von Ihnen genutzten Funktionen können folgende Kategorien verarbeitet werden:"
+      },
+      {
+        "type": "li",
+        "text": "Kontodaten: E-Mail-Adresse, Konto-ID, Anzeigename und Authentifizierungsdatensätze, die zur Erstellung und Sicherung eines Kontos erforderlich sind."
+      },
+      {
+        "type": "li",
+        "text": "Wallet- und Prämienaufzeichnungen: Nutzer-ID, Punktestand, Prämienbetrag, Name und Kennung des Angebots oder der Umfrage, Partnername, Transaktionskennung, Transaktionsstatus, Zeitstempel und Informationen zu Rückbuchungen."
+      },
+      {
+        "type": "li",
+        "text": "Technische Daten und Sicherheitsdaten: IP-Adresse, Browser- und Geräteinformationen, Protokolldaten und Sicherheitssignale, soweit diese vom Website-Host, Authentifizierungsanbieter oder Partner erhoben werden."
+      },
+      {
+        "type": "li",
+        "text": "Daten zu Partnerangeboten: Informationen über ein geöffnetes oder abgeschlossenes Angebot oder eine Umfrage, Berechtigungs- und Abschlussstatus sowie Kennungen, die zur Zuordnung und Überprüfung einer Prämie erforderlich sind."
+      },
+      {
+        "type": "li",
+        "text": "Support-Kommunikation: Informationen, die Sie uns bei einer Kontaktaufnahme freiwillig mitteilen."
+      },
+      {
+        "type": "p",
+        "text": "Bitte senden Sie in Supportnachrichten keine Passwörter, Zahlungskartendaten oder sonstigen sensiblen Informationen."
+      },
+      {
+        "type": "h2",
+        "text": "3. Zwecke der Verarbeitung und Rechtsgrundlagen"
+      },
+      {
+        "type": "p",
+        "text": "Wir verarbeiten personenbezogene Daten nur, wenn eine gültige Rechtsgrundlage besteht. Je nach Funktion und Umständen kann dies Folgendes umfassen:"
+      },
+      {
+        "type": "li",
+        "text": "Maßnahmen auf Ihre Anfrage und die Bereitstellung von Konto- oder Plattformfunktionen (DSGVO Artikel 6 Absatz 1 Buchstabe b);"
+      },
+      {
+        "type": "li",
+        "text": "Betrieb, Sicherung und Fehlerbehebung der Website sowie Verhinderung von Betrug oder doppelten Prämienansprüchen, sofern unsere berechtigten Interessen Ihre Rechte nicht überwiegen (Artikel 6 Absatz 1 Buchstabe f);"
+      },
+      {
+        "type": "li",
+        "text": "Erfüllung rechtlicher Verpflichtungen (Artikel 6 Absatz 1 Buchstabe c);"
+      },
+      {
+        "type": "li",
+        "text": "Einwilligung, sofern diese erforderlich ist, auch für nicht notwendige Cookies oder ähnliche Technologien (Artikel 6 Absatz 1 Buchstabe a)."
+      },
+      {
+        "type": "p",
+        "text": "Wenn die Verarbeitung auf einer Einwilligung beruht, können Sie diese jederzeit widerrufen. Der Widerruf berührt nicht die Rechtmäßigkeit der Verarbeitung vor dem Widerruf."
+      },
+      {
+        "type": "h2",
+        "text": "4. Kontoauthentifizierung und Hosting"
+      },
+      {
+        "type": "p",
+        "text": "Die Website wird über GitHub Pages gehostet. Für die Kontoauthentifizierung und damit verbundene Kontofunktionen wird Supabase verwendet. Diese Anbieter können technische oder kontobezogene Informationen verarbeiten, um ihre Dienste gemäß ihren eigenen Bedingungen und Datenschutzhinweisen bereitzustellen, zu warten und zu sichern."
+      },
+      {
+        "type": "li",
+        "text": "Datenschutzerklärung von Supabase"
+      },
+      {
+        "type": "li",
+        "text": "Datenschutzerklärung von GitHub"
+      },
+      {
+        "type": "h2",
+        "text": "5. Prämien- und Umfragepartner"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform entwickelt Integrationen mit Drittanbietern für Angebote und Umfragen. Dazu gehören Offerwall.GG und Moonetix. Weitere Anbieter können erst hinzugefügt werden, wenn ihre Integrations- und Genehmigungsanforderungen geprüft wurden. Einige Partnerdienste können auf einer vom Partner betriebenen Seite statt direkt auf Reward Platform geöffnet werden."
+      },
+      {
+        "type": "p",
+        "text": "Wenn Sie ein Partnerangebot nutzen, kann der Partner Kennungen und technische Informationen erhalten, die zur Anzeige des Angebots, zur Prüfung der Teilnahmeberechtigung, zur Erkennung von Missbrauch und zur Meldung des Abschlusses erforderlich sind. Reward Platform kann einen Postback oder eine Transaktionsbenachrichtigung erhalten, die beispielsweise eine Nutzerreferenz, eine Transaktionsreferenz, den Angebotsnamen, den Prämienbetrag und den Status enthält. Diese Informationen werden verwendet, um Prämien zuzuordnen, zu überprüfen, gutzuschreiben oder rückgängig zu machen und doppelte oder betrügerische Ansprüche zu verhindern."
+      },
+      {
+        "type": "p",
+        "text": "Partneranbieter können für Daten, die sie direkt über ihre eigenen Dienste erheben, als eigenständige Verantwortliche handeln. Für diese Verarbeitung gelten ihre eigenen Datenschutzhinweise. Bitte lesen Sie vor der Teilnahme die Datenschutzinformationen des Partners. Reward Platform kontrolliert weder die eigenständige Verarbeitung noch die Aufbewahrungspraktiken des Partners."
+      },
+      {
+        "type": "p",
+        "text": "Wir werden diesen Abschnitt um die jeweiligen Anbieter, Zwecke, Datenflüsse und Links zu deren Datenschutzhinweisen ergänzen, sobald die einzelnen Partner genehmigt und aktiviert sind."
+      },
+      {
+        "type": "h2",
+        "text": "6. Cookies, Analyse und Werbung"
+      },
+      {
+        "type": "p",
+        "text": "Die Website kann unbedingt erforderlichen Browser-Speicher oder ähnliche Technologien für Authentifizierung, Sitzungsverwaltung und Sicherheit verwenden. Seiten von Drittanbietern können gemäß ihren eigenen Datenschutzhinweisen eigene Cookies, Pixel oder Zuordnungstechnologien einsetzen. Wir behaupten nicht, dass Partnerseiten frei von Tracking sind."
+      },
+      {
+        "type": "p",
+        "text": "Nicht notwendige Cookies oder ähnliche Technologien werden nur verwendet, wenn die erforderliche Einwilligung vorliegt. Diese Erklärung wird aktualisiert, falls Analyse- oder zusätzliche Werbetechnologien eingeführt werden."
+      },
+      {
+        "type": "h2",
+        "text": "7. Empfänger und internationale Datenübermittlungen"
+      },
+      {
+        "type": "p",
+        "text": "Daten können, soweit dies für den jeweiligen Dienst erforderlich ist, an die oben beschriebenen Hosting-, Authentifizierungs-, Infrastruktur- und Prämienpartner weitergegeben werden. Daten können auch offengelegt werden, wenn dies gesetzlich vorgeschrieben ist oder dem Schutz der Rechte und der Sicherheit der Nutzer und der Plattform dient."
+      },
+      {
+        "type": "p",
+        "text": "Einige Anbieter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten. In diesem Fall müssen Anbieter und Verantwortlicher einen anwendbaren Übermittlungsmechanismus gemäß DSGVO nutzen, beispielsweise einen Angemessenheitsbeschluss oder geeignete Garantien. Die Dokumentation des jeweiligen Anbieters sollte für den konkret genutzten Dienst geprüft werden."
+      },
+      {
+        "type": "h2",
+        "text": "8. Speicherdauer"
+      },
+      {
+        "type": "p",
+        "text": "Wir speichern personenbezogene Daten nur so lange, wie dies für die in dieser Erklärung beschriebenen Zwecke erforderlich ist, einschließlich Kontobetrieb, Prämienabrechnung, Streitbeilegung, Sicherheit und geltender gesetzlicher Pflichten. Die Aufbewahrungsfristen hängen von der Art des Datensatzes und den jeweiligen rechtlichen oder betrieblichen Anforderungen ab. Partneranbieter können für die von ihnen erhobenen Daten eigene Aufbewahrungsfristen anwenden."
+      },
+      {
+        "type": "h2",
+        "text": "9. Ihre Rechte"
+      },
+      {
+        "type": "p",
+        "text": "Vorbehaltlich der Bedingungen und Ausnahmen der DSGVO können Sie das Recht haben:"
+      },
+      {
+        "type": "li",
+        "text": "Auskunft über Ihre personenbezogenen Daten zu verlangen;"
+      },
+      {
+        "type": "li",
+        "text": "die Berichtigung oder Löschung zu verlangen;"
+      },
+      {
+        "type": "li",
+        "text": "die Einschränkung der Verarbeitung zu verlangen;"
+      },
+      {
+        "type": "li",
+        "text": "einer auf berechtigte Interessen gestützten Verarbeitung zu widersprechen;"
+      },
+      {
+        "type": "li",
+        "text": "die von Ihnen bereitgestellten Daten, soweit anwendbar, in einem übertragbaren Format zu erhalten;"
+      },
+      {
+        "type": "li",
+        "text": "eine Einwilligung zu widerrufen, wenn die Verarbeitung auf einer Einwilligung beruht;"
+      },
+      {
+        "type": "li",
+        "text": "bei einer zuständigen Datenschutzaufsichtsbehörde Beschwerde einzulegen."
+      },
+      {
+        "type": "p",
+        "text": "Zur Ausübung Ihrer Rechte kontaktieren Sie info@rewardplatform.eu. Sie können sich auch an die Datenschutzaufsichtsbehörde wenden, die für Ihren Wohnort oder den Sitz des Verantwortlichen zuständig ist."
+      },
+      {
+        "type": "h2",
+        "text": "10. Sicherheit"
+      },
+      {
+        "type": "p",
+        "text": "Wir setzen technische und organisatorische Maßnahmen ein, die dem Schutz personenbezogener Daten dienen. Eine vollständige Sicherheit von Websites oder elektronischen Übertragungen kann nicht garantiert werden. Bitte verwenden Sie ein einzigartiges Passwort und halten Sie Ihre Zugangsdaten vertraulich."
+      },
+      {
+        "type": "h2",
+        "text": "11. Datenschutz von Kindern"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform richtet sich an Erwachsene ab 18 Jahren. Wir beabsichtigen nicht wissentlich, Kindern Konten bereitzustellen. Für einige Partnerangebote können zusätzliche Alters- oder Länderbeschränkungen gelten."
+      },
+      {
+        "type": "h2",
+        "text": "12. Änderungen dieser Datenschutzerklärung"
+      },
+      {
+        "type": "p",
+        "text": "Diese Erklärung kann aktualisiert werden, wenn sich Funktionen, Partner, Datenflüsse oder rechtliche Anforderungen ändern. Das oben angegebene Datum zeigt, wann diese Erklärung zuletzt aktualisiert wurde. Wesentliche Änderungen werden gegebenenfalls über die Website mitgeteilt."
+      },
+      {
+        "type": "h2",
+        "text": "13. Kontakt"
+      },
+      {
+        "type": "p",
+        "text": "Bei Fragen oder Anliegen zum Datenschutz kontaktieren Sie den Verantwortlichen unter info@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Zurück zu Reward Platform"
+      }
+    ]
+  }
+}
