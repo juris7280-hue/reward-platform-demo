@@ -1,0 +1,57 @@
+name: Deploy isolated language preview
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - feature/multilingual-foundation
+    paths:
+      - "translations/language-selector.preview.html"
+      - "translations/language-selector.js"
+      - "translations/i18n.js"
+      - "translations/en.json"
+      - "translations/de.json"
+      - "translations/lv.json"
+      - "translations/ru.json"
+      - "translations/lt.json"
+      - "translations/et.json"
+      - "translations/pl.json"
+      - ".github/workflows/language-preview-pages.yml"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: language-preview-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out preview branch
+        uses: actions/checkout@v4
+      - name: Prepare isolated preview site
+        run: |
+          mkdir -p _site
+          cp translations/language-selector.preview.html _site/index.html
+          cp translations/i18n.js translations/language-selector.js _site/
+          cp translations/en.json translations/de.json translations/lv.json translations/ru.json translations/lt.json translations/et.json translations/pl.json _site/
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy isolated preview
+        id: deployment
+        uses: actions/deploy-pages@v4
