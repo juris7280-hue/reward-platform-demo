@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Language selector integration test</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px}
+#language-mount{padding:16px;border:1px solid #999;border-radius:12px}
+.rp-language-select{font:inherit;padding:9px 12px;border-radius:8px;max-width:100%}
+.pass{color:#087a39}.fail{color:#b42318}
+</style>
+</head>
+<body>
+<h1>Language selector test</h1>
+<p>This isolated test does not load or modify the main website.</p>
+<div id="language-mount"></div>
+<ol id="results"></ol>
+<script type="module">
+import { createI18n } from "./i18n.js";
+import { mountLanguageSelector } from "./language-selector.js";
+
+const results = document.querySelector("#results");
+function report(message, passed) {
+  const item = document.createElement("li");
+  item.textContent = (passed ? "PASS — " : "FAIL — ") + message;
+  item.className = passed ? "pass" : "fail";
+  results.append(item);
+}
+
+try {
+  const i18n = createI18n();
+  const mounted = await mountLanguageSelector({
+    i18n,
+    mount: document.querySelector("#language-mount")
+  });
+  report("Selector mounted with seven language options", mounted.select.options.length === 7);
+  report("Saved/default language is reflected in the selector", mounted.select.value === i18n.getLocale());
+  report("Document language attribute matches the selected language", document.documentElement.lang === i18n.getLocale());
+
+  mounted.select.value = "lv";
+  mounted.select.dispatchEvent(new Event("change"));
+  await new Promise(resolve => setTimeout(resolve, 150));
+  report("Changing language updates the active locale", i18n.getLocale() === "lv");
+  report("Changing language updates the document lang attribute", document.documentElement.lang === "lv");
+  report("Changing language persists the selection", localStorage.getItem("reward-platform-locale") === "lv");
+  mounted.destroy();
+  report("Selector can be cleanly removed", !document.querySelector("#language-mount select"));
+} catch (error) {
+  report(error instanceof Error ? error.message : String(error), false);
+}
+</script>
+</body>
+</html>
