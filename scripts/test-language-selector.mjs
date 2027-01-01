@@ -42,22 +42,25 @@ globalThis.document = {
 const mount = new FakeElement("div");
 let locale = "de";
 const calls = [];
+const localeChanges = [];
 const i18n = {
   async init() { calls.push("init"); return locale; },
   async setLocale(next) { calls.push(next); locale = next; return locale; },
   getLocale() { return locale; }
 };
 
-const mounted = await mountLanguageSelector({ i18n, mount });
+const mounted = await mountLanguageSelector({ i18n, mount, onLocaleChange: value => localeChanges.push(value) });
 assert.equal(mount.children.length, 1, "selector is mounted");
 assert.equal(mounted.select.options.length, 7, "all seven languages are present");
 assert.equal(mounted.select.value, "de", "saved locale is selected");
 assert.equal(document.documentElement.lang, "de", "document language is synchronized");
+assert.deepEqual(localeChanges, ["de"], "initial locale callback runs");
 
 mounted.select.value = "lv";
 await mounted.select.dispatch("change");
 assert.equal(locale, "lv", "language change updates i18n");
 assert.equal(document.documentElement.lang, "lv", "language change updates document lang");
+assert.deepEqual(localeChanges, ["de", "lv"], "locale callback runs after switching");
 assert.equal(mounted.select.disabled, false, "selector is re-enabled after change");
 
 mounted.destroy();
