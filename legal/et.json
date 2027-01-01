@@ -1,0 +1,366 @@
+{
+  "locale": "et",
+  "translation_notice": "Informatiivne tõlge. Ingliskeelne tekst on võrdlusversioon. Enne käivitamist tuleb iga tõlge õiguslikult üle vaadata.",
+  "terms": {
+    "source_file": "terms.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Kasutustingimused"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — Euroopa preemiad, läbipaistvalt"
+      },
+      {
+        "type": "p",
+        "text": "Viimati uuendatud: 30. detsember 2026"
+      },
+      {
+        "type": "h2",
+        "text": "1. Reward Platformist"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform on enne käivitamist arendatav veebisait, mille eesmärk on pakkuda kasutajatele teavet veebipõhiste preemiavõimaluste ja partnerite pakkumiste kohta."
+      },
+      {
+        "type": "h2",
+        "text": "2. Veebisaidi haldaja"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics"
+      },
+      {
+        "type": "p",
+        "text": "E-post: info@rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Veebisait: rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Täiendav õigusalane teave on saadaval meie Impressumi lehel."
+      },
+      {
+        "type": "h2",
+        "text": "3. Veebisaidi praegune olek"
+      },
+      {
+        "type": "p",
+        "text": "Veebisaiti arendatakse praegu. Partnerite pakkumised, preemiakrediidid ja maksefunktsioonid ei ole veel saadaval. Praegu ei garanteerita ühtegi preemiat ega makset."
+      },
+      {
+        "type": "h2",
+        "text": "4. Kasutajakontod"
+      },
+      {
+        "type": "p",
+        "text": "Valikuline konto registreerimine ja sisselogimine võib toimuda Supabase'i kaudu. Kasutajad vastutavad oma sisselogimisandmete turvalisuse ja täpse teabe esitamise eest."
+      },
+      {
+        "type": "h2",
+        "text": "5. Partnerite pakkumised ja preemiad"
+      },
+      {
+        "type": "p",
+        "text": "Kui partnerite pakkumised muutuvad kättesaadavaks, kehtivad nende suhtes vastava partneri tingimused. Õigus preemiale ja selle kinnitamine võivad sõltuda partneri kontrollimenetlusest."
+      },
+      {
+        "type": "h2",
+        "text": "6. Keelatud tegevused"
+      },
+      {
+        "type": "p",
+        "text": "Kasutajad ei tohi preemiasüsteeme manipuleerida, esitada petturlikku teavet, tekitada kunstlikku tegevust ega häirida veebisaidi turvalisust või toimimist."
+      },
+      {
+        "type": "h2",
+        "text": "7. Kolmandate isikute teenused"
+      },
+      {
+        "type": "p",
+        "text": "Veebisait võib kasutada kolmandate isikute teenuseid majutuseks, autentimiseks ja partnerite pakkumisteks. Nendel teenustel võivad olla oma kasutustingimused ja privaatsuspoliitikad."
+      },
+      {
+        "type": "h2",
+        "text": "8. Kättesaadavus ja muudatused"
+      },
+      {
+        "type": "p",
+        "text": "Võime veebisaidi funktsioone uuendada, peatada või lõpetada. Neid tingimusi võidakse platvormi arendamise käigus ajakohastada."
+      },
+      {
+        "type": "h2",
+        "text": "9. Vastutus"
+      },
+      {
+        "type": "p",
+        "text": "Miski nendes tingimustes ei piira vastutust juhul, kui selline piirang on kohaldatava õigusega keelatud või mõjutab kohustuslikke tarbijaõigusi."
+      },
+      {
+        "type": "h2",
+        "text": "10. Kohaldatav õigus"
+      },
+      {
+        "type": "p",
+        "text": "Kohaldatakse Saksamaa ja Euroopa Liidu õigust, ilma et see piiraks kohustuslikke tarbijakaitseõigusi."
+      },
+      {
+        "type": "h2",
+        "text": "11. Kontakt"
+      },
+      {
+        "type": "p",
+        "text": "Küsimuste korral võtke meiega ühendust aadressil info@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Tagasi Reward Platformi"
+      }
+    ]
+  },
+  "privacy": {
+    "source_file": "datenschutz.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Privaatsuspoliitika"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — Euroopa preemiad, läbipaistvalt"
+      },
+      {
+        "type": "p",
+        "text": "Viimati uuendatud: 1. jaanuar 2027"
+      },
+      {
+        "type": "p",
+        "text": "Oluline: Reward Platformi valmistatakse ette käivitamiseks. Mõned konto- ja partnerintegratsiooni komponendid on testimisel. Partneri lehe või testintegratsiooni olemasolu ei tähenda, et rahalised väljamaksed või täielikult käivitatud preemiateenus oleks saadaval. Käesolev teade kirjeldab praeguse veebisaidi kavandatavat või teadaolevalt toimuvat andmetöötlust. Seda tuleb üle vaadata ja täiendada, kui teenusepakkujad, funktsioonid ja töökorraldus on lõplikult kindlaks määratud."
+      },
+      {
+        "type": "h2",
+        "text": "1. Vastutav töötleja ja kontakt"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platformi kaudu töödeldavate isikuandmete eest vastutav töötleja on:"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics | Am Thomelt-Grund 13 | 04603 Nobitz | Saksamaa"
+      },
+      {
+        "type": "p",
+        "text": "Privaatsuskontakt: info@rewardplatform.eu"
+      },
+      {
+        "type": "h2",
+        "text": "2. Töödeldavad isikuandmed"
+      },
+      {
+        "type": "p",
+        "text": "Sõltuvalt kasutatavatest funktsioonidest võidakse töödelda järgmisi andmekategooriaid:"
+      },
+      {
+        "type": "li",
+        "text": "Kontoandmed: e-posti aadress, konto tunnus, kuvatav nimi ja konto loomiseks ning kaitsmiseks vajalikud autentimisandmed."
+      },
+      {
+        "type": "li",
+        "text": "Rahakoti ja preemiate andmed: kasutaja tunnus, punktide saldo, preemia summa, pakkumise või küsitluse nimi ja tunnus, partneri nimi, tehingu tunnus, tehingu olek, ajatemplid ja tühistamise teave."
+      },
+      {
+        "type": "li",
+        "text": "Tehnilised ja turvaandmed: IP-aadress, brauseri ja seadme teave, logiandmed ja turvasignaalid, kui neid kogub veebimajutaja, autentimisteenuse pakkuja või partner."
+      },
+      {
+        "type": "li",
+        "text": "Partneripakkumiste andmed: teave avatud või täidetud pakkumise või küsitluse kohta, sobivuse ja täitmise olek ning preemia omistamiseks ja kontrollimiseks vajalikud tunnused."
+      },
+      {
+        "type": "li",
+        "text": "Klienditoega suhtlemine: teave, mille otsustate meile ühendust võttes esitada."
+      },
+      {
+        "type": "p",
+        "text": "Palun ärge saatke klienditoe sõnumites paroole, maksekaardiandmeid ega muud tundlikku teavet."
+      },
+      {
+        "type": "h2",
+        "text": "3. Andmetöötluse eesmärgid ja õiguslikud alused"
+      },
+      {
+        "type": "p",
+        "text": "Töötleme isikuandmeid üksnes kehtiva õigusliku aluse olemasolul. Sõltuvalt funktsioonist ja asjaoludest võib see hõlmata järgmist:"
+      },
+      {
+        "type": "li",
+        "text": "teie taotlusel toimingute tegemine ning konto või platvormi funktsioonide pakkumine (GDPR-i artikli 6 lõike 1 punkt b);"
+      },
+      {
+        "type": "li",
+        "text": "veebisaidi käitamine, turvamine ja tõrgete kõrvaldamine ning pettuste või korduvate preemianõuete ennetamine, kui meie õigustatud huvid ei kaalu üles teie õigusi (artikli 6 lõike 1 punkt f);"
+      },
+      {
+        "type": "li",
+        "text": "õiguslike kohustuste täitmine (artikli 6 lõike 1 punkt c);"
+      },
+      {
+        "type": "li",
+        "text": "nõusolek, kui see on vajalik, sealhulgas mittevajalike küpsiste või sarnaste tehnoloogiate puhul (artikli 6 lõike 1 punkt a)."
+      },
+      {
+        "type": "p",
+        "text": "Kui töötlemine põhineb nõusolekul, võite selle igal ajal tagasi võtta. Tagasivõtmine ei mõjuta enne seda õiguspäraselt toimunud töötlemise seaduslikkust."
+      },
+      {
+        "type": "h2",
+        "text": "4. Konto autentimine ja veebimajutus"
+      },
+      {
+        "type": "p",
+        "text": "Veebisaiti majutatakse GitHub Pagesi kaudu. Konto autentimiseks ja seotud kontofunktsioonideks kasutatakse Supabase'i. Need teenusepakkujad võivad oma tingimuste ja privaatsusteabe kohaselt töödelda tehnilist või kontoteavet, et oma teenuseid osutada, hooldada ja turvata."
+      },
+      {
+        "type": "li",
+        "text": "Supabase'i privaatsuspoliitika"
+      },
+      {
+        "type": "li",
+        "text": "GitHubi privaatsusavaldus"
+      },
+      {
+        "type": "h2",
+        "text": "5. Preemia- ja küsitluspartnerid"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform arendab integratsioone kolmandate isikute pakkumis- ja küsitlusteenuse pakkujatega. Nende hulka kuuluvad Offerwall.GG ja Moonetix. Teisi pakkujaid võidakse lisada alles pärast nende integratsiooni- ja heakskiidunõuete läbivaatamist. Mõned partneriteenused võivad avaneda partneri hallataval lehel, mitte otse Reward Platformis."
+      },
+      {
+        "type": "p",
+        "text": "Kui otsustate partneri pakkumist kasutada, võib partner saada tunnuseid ja tehnilist teavet, mis on vajalik pakkumise kuvamiseks, sobivuse kontrollimiseks, kuritarvituste tuvastamiseks ja täitmisest teatamiseks. Reward Platform võib saada postback- või tehinguteate, mis sisaldab näiteks kasutajaviidet, tehinguviidet, pakkumise nime, preemia summat ja olekut. Seda teavet kasutatakse preemiate omistamiseks, kontrollimiseks, lisamiseks või tühistamiseks ning korduvate või petturlike nõuete vältimiseks."
+      },
+      {
+        "type": "p",
+        "text": "Partnerteenuse pakkujad võivad olla sõltumatud vastutavad töötlejad nende andmete puhul, mida nad koguvad otse oma teenuste kaudu. Sellele töötlemisele kehtivad nende enda privaatsusteated. Enne osalemist tutvuge partneri privaatsusteabega. Reward Platform ei kontrolli partneri sõltumatut andmetöötlust ega säilitamistavasid."
+      },
+      {
+        "type": "p",
+        "text": "Uuendame seda jaotist vastavate teenusepakkujate, eesmärkide, andmevoogude ja privaatsusteate linkidega pärast iga partneri heakskiitmist ja aktiveerimist."
+      },
+      {
+        "type": "h2",
+        "text": "6. Küpsised, analüütika ja reklaam"
+      },
+      {
+        "type": "p",
+        "text": "Veebisait võib autentimiseks, seansside haldamiseks ja turvalisuseks kasutada rangelt vajalikke brauseri salvestuslahendusi või sarnaseid tehnoloogiaid. Kolmandate isikute partnerilehed võivad oma privaatsusteadete alusel kasutada enda küpsiseid, piksleid või omistamistehnoloogiaid. Me ei väida, et partnerilehtedel jälgimist ei toimu."
+      },
+      {
+        "type": "p",
+        "text": "Mittevajalikke küpsiseid või sarnaseid tehnoloogiaid kasutatakse ainult siis, kui on saadud nõutav nõusolek. Seda poliitikat ajakohastatakse, kui võetakse kasutusele analüütika või täiendavad reklaamitehnoloogiad."
+      },
+      {
+        "type": "h2",
+        "text": "7. Andmete saajad ja rahvusvaheline edastamine"
+      },
+      {
+        "type": "p",
+        "text": "Andmeid võidakse avaldada eespool kirjeldatud majutus-, autentimis-, taristu- ja preemiapartneritele, kui see on vastava teenuse jaoks vajalik. Andmeid võidakse avaldada ka seadusest tuleneva kohustuse täitmiseks või kasutajate ja platvormi õiguste, turvalisuse ning terviklikkuse kaitsmiseks."
+      },
+      {
+        "type": "p",
+        "text": "Mõned teenusepakkujad võivad töödelda andmeid väljaspool Euroopa Majanduspiirkonda. Sellisel juhul peavad teenusepakkuja ja vastutav töötleja tuginema kohaldatavale GDPR-i andmeedastusmehhanismile, näiteks kaitse piisavuse otsusele või asjakohastele kaitsemeetmetele. Konkreetse teenuse puhul tuleb tutvuda kohaldatava teenusepakkuja dokumentatsiooniga."
+      },
+      {
+        "type": "h2",
+        "text": "8. Säilitamine"
+      },
+      {
+        "type": "p",
+        "text": "Säilitame isikuandmeid ainult nii kaua, kui see on vajalik käesolevas poliitikas kirjeldatud eesmärkidel, sealhulgas konto haldamiseks, preemiate arvestuseks, vaidluste lahendamiseks, turvalisuseks ja õiguslike kohustuste täitmiseks. Säilitamisajad sõltuvad kirje liigist ning asjakohastest õiguslikest või tegevusnõuetest. Partnerteenuse pakkujad võivad nende kogutud andmete suhtes kohaldada enda säilitamistähtaegu."
+      },
+      {
+        "type": "h2",
+        "text": "9. Teie õigused"
+      },
+      {
+        "type": "p",
+        "text": "GDPR-is sätestatud tingimuste ja erandite kohaselt võib teil olla õigus:"
+      },
+      {
+        "type": "li",
+        "text": "taotleda juurdepääsu oma isikuandmetele;"
+      },
+      {
+        "type": "li",
+        "text": "taotleda andmete parandamist või kustutamist;"
+      },
+      {
+        "type": "li",
+        "text": "taotleda töötlemise piiramist;"
+      },
+      {
+        "type": "li",
+        "text": "esitada vastuväide õigustatud huvidel põhinevale töötlemisele;"
+      },
+      {
+        "type": "li",
+        "text": "saada enda esitatud andmed ülekantavas vormingus, kui see on kohaldatav;"
+      },
+      {
+        "type": "li",
+        "text": "võtta tagasi nõusolek, kui töötlemine põhineb nõusolekul;"
+      },
+      {
+        "type": "li",
+        "text": "esitada kaebus pädevale andmekaitse järelevalveasutusele."
+      },
+      {
+        "type": "p",
+        "text": "Oma õiguste kasutamiseks võtke ühendust aadressil info@rewardplatform.eu. Samuti võite pöörduda oma elukoha või vastutava töötleja asukoha suhtes pädeva andmekaitseasutuse poole."
+      },
+      {
+        "type": "h2",
+        "text": "10. Turvalisus"
+      },
+      {
+        "type": "p",
+        "text": "Kasutame isikuandmete kaitseks mõeldud tehnilisi ja korralduslikke meetmeid. Veebisaidi ega elektroonilise andmeedastuse täielikku turvalisust ei saa garanteerida. Kasutage kordumatut parooli ja hoidke oma kontoandmeid konfidentsiaalsena."
+      },
+      {
+        "type": "h2",
+        "text": "11. Laste privaatsus"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform on mõeldud vähemalt 18-aastastele täiskasvanutele. Me ei püüa teadlikult pakkuda lastele kontosid. Mõne partneripakkumise suhtes võivad kehtida täiendavad vanuse- või riigipiirangud."
+      },
+      {
+        "type": "h2",
+        "text": "12. Poliitika muudatused"
+      },
+      {
+        "type": "p",
+        "text": "Seda poliitikat võidakse ajakohastada funktsioonide, partnerite, andmevoogude või õiguslike nõuete muutumisel. Ülaosas olev kuupäev näitab poliitika viimase uuendamise aega. Olulistest muudatustest teavitatakse vajaduse korral veebisaidil."
+      },
+      {
+        "type": "h2",
+        "text": "13. Kontakt"
+      },
+      {
+        "type": "p",
+        "text": "Privaatsusküsimuste või taotluste korral võtke vastutava töötlejaga ühendust aadressil info@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Tagasi Reward Platformi"
+      }
+    ]
+  }
+}
