@@ -19,7 +19,8 @@ const LANGUAGE_OPTIONS = [
 export async function mountLanguageSelector({
   i18n,
   mount,
-  label = "Choose language"
+  label = "Choose language",
+  onLocaleChange = () => {}
 } = {}) {
   if (!i18n || typeof i18n.init !== "function" ||
       typeof i18n.setLocale !== "function" ||
@@ -49,6 +50,7 @@ export async function mountLanguageSelector({
 
   const initialLocale = await i18n.init();
   applyLocale(initialLocale);
+  onLocaleChange(initialLocale);
   mount.append(select);
 
   const handleChange = async () => {
@@ -56,6 +58,7 @@ export async function mountLanguageSelector({
     try {
       const locale = await i18n.setLocale(select.value);
       applyLocale(locale);
+      onLocaleChange(locale);
     } catch (error) {
       select.value = i18n.getLocale();
       throw error;
