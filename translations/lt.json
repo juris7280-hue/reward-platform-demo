@@ -115,5 +115,17 @@
   "legal.github": "„GitHub“ privatumo pareiškimas",
   "footer.notice": "Informacinis puslapis prieš paleidimą. Paslauga šiuo metu nepriima naudotojų ir nėra prijungta prie reklamos partnerio.",
   "footer.privacy": "Privatumas ir sąlygos",
-  "footer.impressum": "Teisinė informacija"
+  "footer.impressum": "Teisinė informacija",
+  "auth.consentLead": "Sutinku su",
+  "auth.consentTerms": "Paslaugų teikimo sąlygomis",
+  "auth.consentJoin": "ir patvirtinu, kad susipažinau su",
+  "auth.consentPrivacy": "Privatumo politika",
+  "auth.recoveryTitle": "Nustatyti naują slaptažodį",
+  "legal.privacyP1": "Ši išankstinio paleidimo svetainė suteikia galimybę savanoriškai registruotis ir prisijungti el. paštu per „Supabase“. „Supabase“ tvarko paskyros duomenis autentifikavimo tikslais. Aktyvios mokėjimų funkcijos, analitikos ar reklamos stebėjimo scenarijų nėra.",
+  "legal.privacyP2": "Svetainė talpinama naudojant „GitHub Pages“. „GitHub“ pagal savo privatumo sąlygas gali tvarkyti techninę informaciją, reikalingą svetainei pateikti ir apsaugoti. Skaitykite",
+  "legal.privacyP3": "Prieš įjungiant paskyras ar partnerių pasiūlymus, šį pranešimą pakeis išsami privatumo politika, kurioje bus nurodytas duomenų valdytojas, kontaktai, renkami duomenys, tikslai, teisiniai pagrindai, gavėjai, saugojimo laikotarpiai ir naudotojų teisės.",
+  "legal.termsP1": "Ši svetainė šiuo metu yra tik informacinis puslapis prieš paleidimą. Joje neteikiamos finansinės paslaugos, nesiūlomas darbas, negarantuojamos pajamos, nėra aktyvių reklaminių užduočių ar piniginių išmokų.",
+  "legal.termsP2": "Pradėjus teikti paslaugą, atskirose sąlygose bus paaiškinti tinkamumo reikalavimai, pasiūlymų sąlygos, atlygio tarifai, patvirtinimas, atšaukimai, išmokėjimo ribos, mokėjimo būdai, skundai ir paskyros uždarymas. Už demonstraciją ar nepatvirtintą veiksmą realus atlygis nepriklauso.",
+  "legal.termsP3": "Prieš pradedant priimti naudotojus ar apdoroti atlygio mokėjimus bus paskelbta operatoriaus teisinė tapatybė, registracijos / kontaktinis adresas ir pagalbos kontaktai.",
+  "footer.copyright": "© 2026 Reward Platform ·"
 }
