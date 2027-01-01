@@ -52,6 +52,7 @@ const i18n = {
 const mounted = await mountLanguageSelector({ i18n, mount, onLocaleChange: value => localeChanges.push(value) });
 assert.equal(mount.children.length, 1, "selector is mounted");
 assert.equal(mounted.select.options.length, 7, "all seven languages are present");
+assert.deepEqual(mounted.select.options.map(option => option.value), ["en", "de", "lv", "ru", "lt", "et", "pl"], "language codes and order are correct");
 assert.equal(mounted.select.value, "de", "saved locale is selected");
 assert.equal(document.documentElement.lang, "de", "document language is synchronized");
 assert.deepEqual(localeChanges, ["de"], "initial locale callback runs");
@@ -62,6 +63,14 @@ assert.equal(locale, "lv", "language change updates i18n");
 assert.equal(document.documentElement.lang, "lv", "language change updates document lang");
 assert.deepEqual(localeChanges, ["de", "lv"], "locale callback runs after switching");
 assert.equal(mounted.select.disabled, false, "selector is re-enabled after change");
+
+for (const code of ["en", "de", "lv", "ru", "lt", "et", "pl"]) {
+  mounted.select.value = code;
+  await mounted.select.dispatch("change");
+  assert.equal(i18n.getLocale(), code, `selector changes locale to ${code}`);
+  assert.equal(document.documentElement.lang, code, `document lang updates to ${code}`);
+  assert.equal(mounted.select.disabled, false, `selector is enabled after selecting ${code}`);
+}
 
 mounted.destroy();
 assert.equal(mounted.select.removed, true, "destroy removes selector");
