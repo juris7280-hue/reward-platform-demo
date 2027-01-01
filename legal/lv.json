@@ -1,0 +1,366 @@
+{
+  "locale": "lv",
+  "translation_notice": "Informatīvs tulkojums. Atsauces teksts ir angļu valodas versija. Pirms palaišanas katrs tulkojums ir juridiski jāpārbauda.",
+  "terms": {
+    "source_file": "terms.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Pakalpojuma noteikumi"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — Eiropas atlīdzības, pārskatāmi"
+      },
+      {
+        "type": "p",
+        "text": "Pēdējo reizi atjaunināts: 2026. gada 30. decembrī"
+      },
+      {
+        "type": "h2",
+        "text": "1. Par Reward Platform"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform ir vietne pirms oficiālās palaišanas, kas tiek izstrādāta, lai sniegtu lietotājiem informāciju par tiešsaistes atlīdzību iespējām un partneru piedāvājumiem."
+      },
+      {
+        "type": "h2",
+        "text": "2. Vietnes operators"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics"
+      },
+      {
+        "type": "p",
+        "text": "E-pasts: info@rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Vietne: rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Papildu juridiskā informācija ir pieejama mūsu Impressum lapā."
+      },
+      {
+        "type": "h2",
+        "text": "3. Pašreizējais vietnes statuss"
+      },
+      {
+        "type": "p",
+        "text": "Vietne pašlaik tiek izstrādāta. Partneru piedāvājumi, atlīdzības kredīti un maksājumu funkcijas vēl nav pieejamas. Pašlaik netiek garantētas nekādas atlīdzības vai izmaksas."
+      },
+      {
+        "type": "h2",
+        "text": "4. Lietotāju konti"
+      },
+      {
+        "type": "p",
+        "text": "Izvēles konta reģistrācija un pieteikšanās var tikt nodrošināta, izmantojot Supabase. Lietotāji ir atbildīgi par savu pieteikšanās datu drošību un precīzas informācijas sniegšanu."
+      },
+      {
+        "type": "h2",
+        "text": "5. Partneru piedāvājumi un atlīdzības"
+      },
+      {
+        "type": "p",
+        "text": "Kad partneru piedāvājumi būs pieejami, uz tiem attieksies attiecīgā partnera noteikumi. Tiesības saņemt atlīdzību un tās apstiprināšana var būt atkarīga no partnera pārbaudes procesa."
+      },
+      {
+        "type": "h2",
+        "text": "6. Aizliegtas darbības"
+      },
+      {
+        "type": "p",
+        "text": "Lietotāji nedrīkst manipulēt ar atlīdzību sistēmām, sniegt krāpniecisku informāciju, radīt mākslīgas aktivitātes vai traucēt vietnes drošībai un darbībai."
+      },
+      {
+        "type": "h2",
+        "text": "7. Trešo pušu pakalpojumi"
+      },
+      {
+        "type": "p",
+        "text": "Vietne var izmantot trešo pušu pakalpojumus mitināšanai, autentifikācijai un partneru piedāvājumiem. Šiem pakalpojumiem var būt savi lietošanas noteikumi un privātuma politikas."
+      },
+      {
+        "type": "h2",
+        "text": "8. Pieejamība un izmaiņas"
+      },
+      {
+        "type": "p",
+        "text": "Mēs varam atjaunināt, apturēt vai pārtraukt vietnes funkcijas. Šie noteikumi var tikt atjaunināti līdz ar platformas attīstību."
+      },
+      {
+        "type": "h2",
+        "text": "9. Atbildība"
+      },
+      {
+        "type": "p",
+        "text": "Nekas šajos noteikumos neierobežo atbildību gadījumos, kad šāds ierobežojums ir aizliegts piemērojamajos tiesību aktos vai skar obligātās patērētāju tiesības."
+      },
+      {
+        "type": "h2",
+        "text": "10. Piemērojamie tiesību akti"
+      },
+      {
+        "type": "p",
+        "text": "Piemērojami Vācijas un Eiropas Savienības tiesību akti, neskarot obligātās patērētāju aizsardzības tiesības."
+      },
+      {
+        "type": "h2",
+        "text": "11. Kontakti"
+      },
+      {
+        "type": "p",
+        "text": "Jautājumu gadījumā sazinieties ar mums: info@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Atpakaļ uz Reward Platform"
+      }
+    ]
+  },
+  "privacy": {
+    "source_file": "datenschutz.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Privātuma politika"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — Eiropas atlīdzības, pārskatāmi"
+      },
+      {
+        "type": "p",
+        "text": "Pēdējo reizi atjaunināts: 2027. gada 1. janvārī"
+      },
+      {
+        "type": "p",
+        "text": "Svarīgi: Reward Platform tiek gatavota palaišanai. Dažas kontu un partneru integrācijas komponentes tiek testētas. Partnera lapas vai testa integrācijas pieejamība nenozīmē, ka ir pieejamas naudas izmaksas vai pilnībā palaists atlīdzību pakalpojums. Šis paziņojums apraksta pašreizējai vietnei zināmo vai plānoto datu apstrādi. Tas ir jāpārskata un jāpapildina, kad pakalpojumu sniedzēji, funkcijas un darbības kārtība būs galīgi noteikta."
+      },
+      {
+        "type": "h2",
+        "text": "1. Pārzinis un kontaktinformācija"
+      },
+      {
+        "type": "p",
+        "text": "Par Reward Platform apstrādāto personas datu pārzini ir:"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics | Am Thomelt-Grund 13 | 04603 Nobitz | Vācija"
+      },
+      {
+        "type": "p",
+        "text": "Privātuma jautājumiem: info@rewardplatform.eu"
+      },
+      {
+        "type": "h2",
+        "text": "2. Personas dati, kurus var apstrādāt"
+      },
+      {
+        "type": "p",
+        "text": "Atkarībā no izmantotajām funkcijām var tikt apstrādātas šādas kategorijas:"
+      },
+      {
+        "type": "li",
+        "text": "Konta dati: e-pasta adrese, konta identifikators, parādāmais vārds un autentifikācijas ieraksti, kas nepieciešami konta izveidei un aizsardzībai."
+      },
+      {
+        "type": "li",
+        "text": "Maka un atlīdzību ieraksti: lietotāja identifikators, punktu atlikums, atlīdzības summa, piedāvājuma vai aptaujas nosaukums un identifikators, partnera nosaukums, darījuma identifikators, darījuma statuss, laika atzīmes un informācija par darījuma atcelšanu."
+      },
+      {
+        "type": "li",
+        "text": "Tehniskie un drošības dati: IP adrese, pārlūka un ierīces informācija, žurnālu dati un drošības signāli, ja tos ievāc vietnes mitinātājs, autentifikācijas pakalpojumu sniedzējs vai partneris."
+      },
+      {
+        "type": "li",
+        "text": "Partneru piedāvājumu dati: informācija par atvērtu vai izpildītu piedāvājumu vai aptauju, atbilstības un izpildes statuss, kā arī identifikatori, kas vajadzīgi atlīdzības attiecināšanai un pārbaudei."
+      },
+      {
+        "type": "li",
+        "text": "Atbalsta saziņa: informācija, kuru izvēlaties sniegt, sazinoties ar mums."
+      },
+      {
+        "type": "p",
+        "text": "Lūdzu, nesūtiet paroles, maksājumu karšu datus vai citu sensitīvu informāciju atbalsta ziņojumos."
+      },
+      {
+        "type": "h2",
+        "text": "3. Datu apstrādes mērķi un tiesiskais pamats"
+      },
+      {
+        "type": "p",
+        "text": "Personas datus apstrādājam tikai tad, ja pastāv derīgs tiesiskais pamats. Atkarībā no funkcijas un apstākļiem tas var ietvert:"
+      },
+      {
+        "type": "li",
+        "text": "Darbības pēc jūsu pieprasījuma un konta vai platformas funkciju nodrošināšanu (VDAR 6. panta 1. punkta b) apakšpunkts);"
+      },
+      {
+        "type": "li",
+        "text": "Vietnes darbību, drošību un problēmu novēršanu, kā arī krāpšanas vai atkārtotu atlīdzības pieprasījumu novēršanu, ja mūsu leģitīmās intereses nepārsniedz jūsu tiesības (6. panta 1. punkta f) apakšpunkts);"
+      },
+      {
+        "type": "li",
+        "text": "Juridisko pienākumu izpildi (6. panta 1. punkta c) apakšpunkts);"
+      },
+      {
+        "type": "li",
+        "text": "Piekrišanu, ja tā ir nepieciešama, tostarp nebūtiskām sīkdatnēm vai līdzīgām tehnoloģijām (6. panta 1. punkta a) apakšpunkts)."
+      },
+      {
+        "type": "p",
+        "text": "Ja apstrāde balstās uz piekrišanu, varat to atsaukt jebkurā laikā. Atsaukšana neietekmē apstrādes likumību, kas veikta pirms atsaukšanas."
+      },
+      {
+        "type": "h2",
+        "text": "4. Konta autentifikācija un mitināšana"
+      },
+      {
+        "type": "p",
+        "text": "Vietne tiek mitināta, izmantojot GitHub Pages. Konta autentifikācijai un ar to saistītajām konta funkcijām tiek izmantots Supabase. Šie pakalpojumu sniedzēji var apstrādāt tehnisku vai konta informāciju, lai nodrošinātu, uzturētu un aizsargātu savus pakalpojumus saskaņā ar saviem noteikumiem un privātuma informāciju."
+      },
+      {
+        "type": "li",
+        "text": "Supabase privātuma politika"
+      },
+      {
+        "type": "li",
+        "text": "GitHub privātuma paziņojums"
+      },
+      {
+        "type": "h2",
+        "text": "5. Atlīdzību un aptauju partneri"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform izstrādā integrācijas ar trešo pušu piedāvājumu un aptauju pakalpojumu sniedzējiem. To vidū ir Offerwall.GG un Moonetix. Citus pakalpojumu sniedzējus var pievienot tikai pēc to integrācijas un apstiprināšanas prasību pārskatīšanas. Daži partneru pakalpojumi var tikt atvērti partnera pārvaldītā lapā, nevis tieši Reward Platform."
+      },
+      {
+        "type": "p",
+        "text": "Ja izvēlaties izmantot partnera piedāvājumu, partneris var saņemt identifikatorus un tehnisko informāciju, kas vajadzīga piedāvājuma attēlošanai, atbilstības pārbaudei, ļaunprātīgas izmantošanas atklāšanai un izpildes paziņošanai. Reward Platform var saņemt atpakaļpaziņojumu vai darījuma paziņojumu, kurā var būt lietotāja atsauce, darījuma atsauce, piedāvājuma nosaukums, atlīdzības summa un statuss. Šo informāciju izmanto atlīdzību attiecināšanai, pārbaudei, ieskaitīšanai vai anulēšanai, kā arī dubultu vai krāpniecisku pieprasījumu novēršanai."
+      },
+      {
+        "type": "p",
+        "text": "Partneru pakalpojumu sniedzēji var būt neatkarīgi pārziņi attiecībā uz datiem, ko tie ievāc savos pakalpojumos. Šādai apstrādei piemēro viņu privātuma paziņojumus. Pirms dalības, lūdzu, iepazīstieties ar partnera privātuma informāciju. Reward Platform nekontrolē partnera neatkarīgo datu apstrādi vai glabāšanas praksi."
+      },
+      {
+        "type": "p",
+        "text": "Mēs papildināsim šo sadaļu ar attiecīgo pakalpojumu sniedzēju nosaukumiem, mērķiem, datu plūsmām un saitēm uz to privātuma paziņojumiem, tiklīdz katrs partneris būs apstiprināts un aktivizēts."
+      },
+      {
+        "type": "h2",
+        "text": "6. Sīkdatnes, analītika un reklāma"
+      },
+      {
+        "type": "p",
+        "text": "Vietne var izmantot tikai obligāti nepieciešamu pārlūka krātuvi vai līdzīgas tehnoloģijas autentifikācijai, sesijas pārvaldībai un drošībai. Trešo pušu partneru lapās saskaņā ar to privātuma paziņojumiem var tikt izmantotas pašu sīkdatnes, pikseļi vai attiecināšanas tehnoloģijas. Mēs neapgalvojam, ka partneru lapās netiek izmantota izsekošana."
+      },
+      {
+        "type": "p",
+        "text": "Nebūtiskas sīkdatnes vai līdzīgas tehnoloģijas tiks izmantotas tikai tad, ja būs saņemta nepieciešamā piekrišana. Šī politika tiks atjaunināta, ja tiks ieviesta analītika vai papildu reklāmas tehnoloģijas."
+      },
+      {
+        "type": "h2",
+        "text": "7. Saņēmēji un starptautiska datu nosūtīšana"
+      },
+      {
+        "type": "p",
+        "text": "Datus var nodot iepriekš aprakstītajiem mitināšanas, autentifikācijas, infrastruktūras un atlīdzību partneriem, ja tas nepieciešams attiecīgajam pakalpojumam. Datus var izpaust arī tad, ja to prasa likums vai tas nepieciešams lietotāju un platformas tiesību, drošības un integritātes aizsardzībai."
+      },
+      {
+        "type": "p",
+        "text": "Daži pakalpojumu sniedzēji var apstrādāt datus ārpus Eiropas Ekonomikas zonas. Šādos gadījumos pakalpojumu sniedzējam un pārzinim jāizmanto piemērojams VDAR paredzēts datu nosūtīšanas mehānisms, piemēram, lēmums par aizsardzības līmeņa pietiekamību vai atbilstošas garantijas. Jāpārbauda konkrētajam pakalpojumam piemērojamā pakalpojumu sniedzēja dokumentācija."
+      },
+      {
+        "type": "h2",
+        "text": "8. Datu glabāšanas ilgums"
+      },
+      {
+        "type": "p",
+        "text": "Personas datus glabājam tikai tik ilgi, cik nepieciešams šajā politikā aprakstītajiem mērķiem, tostarp konta darbībai, atlīdzību uzskaitei, strīdu risināšanai, drošībai un piemērojamo juridisko pienākumu izpildei. Glabāšanas termiņi ir atkarīgi no ieraksta veida un attiecīgajām juridiskajām vai darbības prasībām. Partneru pakalpojumu sniedzēji var piemērot savus glabāšanas termiņus datiem, ko tie ievāc."
+      },
+      {
+        "type": "h2",
+        "text": "9. Jūsu tiesības"
+      },
+      {
+        "type": "p",
+        "text": "Ievērojot VDAR nosacījumus un izņēmumus, jums var būt tiesības:"
+      },
+      {
+        "type": "li",
+        "text": "Pieprasīt piekļuvi saviem personas datiem;"
+      },
+      {
+        "type": "li",
+        "text": "Pieprasīt datu labošanu vai dzēšanu;"
+      },
+      {
+        "type": "li",
+        "text": "Pieprasīt apstrādes ierobežošanu;"
+      },
+      {
+        "type": "li",
+        "text": "Iebilst pret apstrādi, kas balstīta uz leģitīmajām interesēm;"
+      },
+      {
+        "type": "li",
+        "text": "Saņemt jūsu sniegtos datus pārnesamā formātā, ja tas piemērojams;"
+      },
+      {
+        "type": "li",
+        "text": "Atsaukt piekrišanu, ja apstrāde balstās uz piekrišanu;"
+      },
+      {
+        "type": "li",
+        "text": "Iesniegt sūdzību kompetentajai datu aizsardzības uzraudzības iestādei."
+      },
+      {
+        "type": "p",
+        "text": "Lai īstenotu savas tiesības, sazinieties ar info@rewardplatform.eu. Varat arī vērsties datu aizsardzības iestādē, kas ir kompetenta jūsu dzīvesvietā vai pārziņa atrašanās vietā."
+      },
+      {
+        "type": "h2",
+        "text": "10. Drošība"
+      },
+      {
+        "type": "p",
+        "text": "Mēs izmantojam tehniskus un organizatoriskus pasākumus, kuru mērķis ir aizsargāt personas datus. Nevar garantēt pilnīgu vietnes vai elektroniskās pārsūtīšanas drošību. Lūdzu, izmantojiet unikālu paroli un glabājiet konta piekļuves datus konfidenciāli."
+      },
+      {
+        "type": "h2",
+        "text": "11. Bērnu privātums"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform ir paredzēta pieaugušajiem no 18 gadu vecuma. Mēs apzināti necenšamies nodrošināt kontus bērniem. Dažiem partneru piedāvājumiem var būt papildu vecuma vai valsts ierobežojumi."
+      },
+      {
+        "type": "h2",
+        "text": "12. Šīs politikas izmaiņas"
+      },
+      {
+        "type": "p",
+        "text": "Šī politika var tikt atjaunināta, mainoties funkcijām, partneriem, datu plūsmām vai juridiskajām prasībām. Augšpusē norādīts šīs politikas pēdējās atjaunināšanas datums. Būtiskas izmaiņas vajadzības gadījumā tiks paziņotas vietnē."
+      },
+      {
+        "type": "h2",
+        "text": "13. Kontakti"
+      },
+      {
+        "type": "p",
+        "text": "Privātuma jautājumu vai pieprasījumu gadījumā sazinieties ar pārzini: info@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Atpakaļ uz Reward Platform"
+      }
+    ]
+  }
+}
