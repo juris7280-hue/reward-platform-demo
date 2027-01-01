@@ -45,7 +45,17 @@ main{min-width:0}.topline{display:flex;justify-content:space-between;align-items
 </section>
 <section id="page-users" class="hidden"><div class="panel"><h2>Lietotāju konti</h2><div id="users-table" class="empty">Dati tiek ielādēti…</div></div></section>
 <section id="page-wallets" class="hidden"><div class="panel"><h2>Punktu maki</h2><div id="wallets-table" class="empty">Dati tiek ielādēti…</div></div></section>
-<section id="page-partners" class="hidden"><div class="panel"><h2>Partneru notikumi</h2><div id="partners-table" class="empty">Dati tiek ielādēti…</div></div><div class="panel"><h2>TheoremReach atlikumi</h2><div id="debts-table" class="empty">Dati tiek ielādēti…</div></div></section>
+<section id="page-partners" class="hidden">
+<div class="panel"><h2>Integrāciju tehniskais statuss</h2>
+<p class="muted">Pēdējā manuālā pārbaude: 2027-01-01. Versijas un aktīvais statuss pārbaudīti Supabase. Šis ir pārbaudes momenta fiksēts pārskats, nevis tiešsaistes funkciju monitorings.</p>
+<div id="function-status-table"></div>
+</div>
+<div class="panel"><h2>Pēdējie pārbaudītie pieprasījumi</h2>
+<div class="muted">Žurnālu pārbaudē Offerwall.GG saišu funkcijai bija HTTP 200 atbildes. Offerwall.GG postback pārbaudē bija HTTP 200 atbildes, kā arī viens HTTP 400 testa pieprasījums. Šie rezultāti apliecina funkciju atbildes, bet ne reālu lietotāja atlīdzības ieskaitīšanu.</div>
+</div>
+<div class="panel"><h2>Partneru darījumu notikumi</h2><div id="partners-table" class="empty">Dati tiek ielādēti…</div></div>
+<div class="panel"><h2>TheoremReach atlikumi</h2><div id="debts-table" class="empty">Dati tiek ielādēti…</div></div>
+</section>
 <section id="page-payouts" class="hidden"><div class="panel"><h2>Izmaksu pieprasījumi</h2><div id="payouts-table" class="empty">Dati tiek ielādēti…</div></div></section>
 <section id="page-finance" class="hidden"><div class="panel"><h2>Finanšu datu pārskats</h2><p class="muted">Šī sākotnējā versija rāda datubāzē saglabātos darījumu un izmaksu ierakstus. Nodokļu aprēķini un grāmatvedības pārskati nav aktivizēti, jo vispirms jāapstiprina partneru un darījumu uzskaites definīcijas.</p><div id="finance-table" class="empty">Dati tiek ielādēti…</div></div></section>
 <section id="page-stats" class="hidden">
@@ -97,6 +107,14 @@ async function load(){
  table('payouts-table',['ID','Lietotāja ID','Punkti','Veids','Statuss','Izveidots','Dāvanu karte','Valsts'],cache.payouts.map(x=>[x.id,x.user_id,x.points,x.payout_method,x.status,x.created_at,x.gift_card_brand,x.gift_card_country]));
  table('recent-payouts',['Lietotāja ID','Punkti','Veids','Statuss','Datums'],cache.payouts.slice(0,8).map(x=>[x.user_id,x.points,x.payout_method,x.status,x.created_at]));
  table('partners-table',['Darījuma ID','Lietotāja ID','Atlīdzības punkti','Atgrieztie punkti','Statuss','Datums'],cache.events.map(x=>[x.transaction_id,x.user_id,x.reward_points,x.reversed_points,x.event_status,x.created_at]));
+ table('function-status-table',['Partneris','Supabase funkcija','Versija','Statuss'],[
+ ['Moonetix','moonetix-postback','9','Aktīva'],
+ ['TheoremReach','theoremreach-postback','8','Aktīva'],
+ ['Offerwall.GG','offerwall-gg-postback','3','Aktīva'],
+ ['Offerwall.GG','offerwall-gg-link','2','Aktīva'],
+ ['Offerwall','offerwall-link','11','Aktīva'],
+ ['MMWall','mmwall-postback','11','Aktīva']
+ ]);
  table('debts-table',['Lietotāja ID','Parāda punkti','Atjaunots'],cache.debts.map(x=>[x.user_id,x.debt_points,x.updated_at]));
  table('finance-table',['Partneris','Darījumu ieraksti','Punktu summa'],Object.entries(cache.transactions.reduce((a,x)=>{const k=x.provider||'Nav norādīts';a[k]??={n:0,sum:0};a[k].n++;a[k].sum+=Number(x.amount)||0;return a},{})).map(([k,v])=>[k,v.n,v.sum]));
  const totalPoints=cache.wallets.reduce((s,x)=>s+(Number(x.points)||0),0);
