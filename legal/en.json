@@ -1,0 +1,294 @@
+{
+  "locale": "en",
+  "translation_notice": "Reference-language legal text. Translations are informational and must be checked against the final legal documents and actual data flows before launch.",
+  "terms": {
+    "source_file": "terms.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Terms of Service"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — European rewards, transparently"
+      },
+      {
+        "type": "p",
+        "text": "Last updated: 30 December 2026"
+      },
+      {
+        "type": "h2",
+        "text": "1. About Reward Platform"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform is a pre-launch website being developed to provide users with information about online reward opportunities and partner offers."
+      },
+      {
+        "type": "h2",
+        "text": "2. Website Operator"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics"
+      },
+      {
+        "type": "p",
+        "text": "Email: partners@rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Website: rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Further legal information is available on our Impressum page."
+      },
+      {
+        "type": "h2",
+        "text": "3. Current Website Status"
+      },
+      {
+        "type": "p",
+        "text": "The website is currently under development. Partner offers, reward credits and payment features are not yet available. No rewards or payments are currently guaranteed."
+      },
+      {
+        "type": "h2",
+        "text": "4. User Accounts"
+      },
+      {
+        "type": "p",
+        "text": "Optional account registration and sign-in may be provided through Supabase. Users are responsible for keeping their login details secure and providing accurate information."
+      },
+      {
+        "type": "h2",
+        "text": "5. Partner Offers and Rewards"
+      },
+      {
+        "type": "p",
+        "text": "When partner offers become available, they will be subject to the applicable partner conditions. Reward eligibility and approval may depend on the partner's verification process."
+      },
+      {
+        "type": "h2",
+        "text": "6. Prohibited Activities"
+      },
+      {
+        "type": "p",
+        "text": "Users must not manipulate reward systems, submit fraudulent information, create artificial activity or interfere with the security and operation of the website."
+      },
+      {
+        "type": "h2",
+        "text": "7. Third-Party Services"
+      },
+      {
+        "type": "p",
+        "text": "The website may use third-party services for hosting, authentication and partner offers. Those services may have their own terms and privacy policies."
+      },
+      {
+        "type": "h2",
+        "text": "8. Availability and Changes"
+      },
+      {
+        "type": "p",
+        "text": "We may update, suspend or discontinue website features. These terms may be updated as the platform develops."
+      },
+      {
+        "type": "h2",
+        "text": "9. Liability"
+      },
+      {
+        "type": "p",
+        "text": "Nothing in these terms limits liability where such limitation is prohibited by applicable law or affects mandatory consumer rights."
+      },
+      {
+        "type": "h2",
+        "text": "10. Applicable Law"
+      },
+      {
+        "type": "p",
+        "text": "Applicable German and European Union law applies, without prejudice to mandatory consumer protection rights."
+      },
+      {
+        "type": "h2",
+        "text": "11. Contact"
+      },
+      {
+        "type": "p",
+        "text": "For questions, contact us at partners@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Back to Reward Platform"
+      }
+    ]
+  },
+  "privacy": {
+    "source_file": "datenschutz.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Privacy Policy"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — European rewards, transparently"
+      },
+      {
+        "type": "p",
+        "text": "Last updated: 1 January 2027"
+      },
+      {
+        "type": "p",
+        "text": "Important: Reward Platform is being prepared for launch. Some account and partner-integration components are in testing. The availability of a partner page or test integration does not mean that cash withdrawals or a fully launched rewards service are available. This notice describes the processing known to be planned or used by the current website. It must be reviewed and completed as providers, features and operational arrangements are finalised."
+      },
+      {
+        "type": "h2",
+        "text": "1. Controller and contact"
+      },
+      {
+        "type": "p",
+        "text": "The controller responsible for personal data processed by Reward Platform is:"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics Am Thomelt-Grund 13 04603 Nobitz Germany"
+      },
+      {
+        "type": "p",
+        "text": "Privacy contact: info@rewardplatform.eu"
+      },
+      {
+        "type": "h2",
+        "text": "2. Personal data that may be processed"
+      },
+      {
+        "type": "p",
+        "text": "Depending on the features you use, the following categories may be processed:"
+      },
+      {
+        "type": "p",
+        "text": "Please do not send passwords, payment-card details or other sensitive information in support messages."
+      },
+      {
+        "type": "h2",
+        "text": "3. Why we process data and legal bases"
+      },
+      {
+        "type": "p",
+        "text": "We process personal data only where a valid legal basis applies. Depending on the feature and circumstances, this may include:"
+      },
+      {
+        "type": "p",
+        "text": "Where processing relies on consent, you may withdraw it at any time. Withdrawal does not affect processing carried out lawfully before withdrawal."
+      },
+      {
+        "type": "h2",
+        "text": "4. Account authentication and hosting"
+      },
+      {
+        "type": "p",
+        "text": "The website is hosted through GitHub Pages. Account authentication and related account functions use Supabase. These providers may process technical or account information to provide, maintain and secure their services, subject to their own terms and privacy information."
+      },
+      {
+        "type": "h2",
+        "text": "5. Reward and survey partners"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform is developing integrations with third-party offer and survey providers. These include Offerwall.GG and Moonetix. Other providers may be added only when their integration and approval requirements have been reviewed. Some partner services may open on a partner-controlled page rather than directly on Reward Platform."
+      },
+      {
+        "type": "p",
+        "text": "When you choose to use a partner offer, the partner may receive identifiers and technical information needed to display the offer, check eligibility, detect abuse and report completion. Reward Platform may receive a postback or transaction notification containing information such as a user reference, transaction reference, offer name, reward amount and status. This information is used to attribute, verify, credit or reverse rewards and to prevent duplicate or fraudulent claims."
+      },
+      {
+        "type": "p",
+        "text": "Partner providers may act as independent controllers for data they collect directly through their own services. Their own privacy notices apply to that processing. Please review the partner's privacy information before participating. Reward Platform does not control the partner's independent processing or retention practices."
+      },
+      {
+        "type": "p",
+        "text": "We will update this section with the relevant provider identities, purposes, data flows and links to their privacy notices as each partner is approved and enabled."
+      },
+      {
+        "type": "h2",
+        "text": "6. Cookies, analytics and advertising"
+      },
+      {
+        "type": "p",
+        "text": "The website may use strictly necessary browser storage or similar technologies for authentication, session handling and security. Third-party partner pages may use their own cookies, pixels or attribution technologies under their own privacy notices. We do not claim that partner pages are free of tracking."
+      },
+      {
+        "type": "p",
+        "text": "Non-essential cookies or similar technologies will be used only where the required consent has been obtained. This policy will be updated if analytics or additional advertising technologies are introduced."
+      },
+      {
+        "type": "h2",
+        "text": "7. Recipients and international transfers"
+      },
+      {
+        "type": "p",
+        "text": "Data may be disclosed to the hosting, authentication, infrastructure and reward partners described above where necessary for the relevant service. Data may also be disclosed where required by law or to protect the rights, security and integrity of users and the platform."
+      },
+      {
+        "type": "p",
+        "text": "Some providers may process data outside the European Economic Area. Where this occurs, the provider and controller must rely on an applicable GDPR transfer mechanism, such as an adequacy decision or appropriate safeguards. The applicable provider documentation should be reviewed for the specific service used."
+      },
+      {
+        "type": "h2",
+        "text": "8. Retention"
+      },
+      {
+        "type": "p",
+        "text": "We retain personal data only for as long as needed for the purposes described in this policy, including account operation, reward accounting, dispute handling, security and applicable legal obligations. Retention periods depend on the type of record and the relevant legal or operational requirement. Partner providers may apply their own retention periods to data they collect."
+      },
+      {
+        "type": "h2",
+        "text": "9. Your rights"
+      },
+      {
+        "type": "p",
+        "text": "Subject to the conditions and exceptions in the GDPR, you may have the right to:"
+      },
+      {
+        "type": "p",
+        "text": "To exercise your rights, contact info@rewardplatform.eu. You may also contact the data protection authority competent for your place of residence or the controller's establishment."
+      },
+      {
+        "type": "h2",
+        "text": "10. Security"
+      },
+      {
+        "type": "p",
+        "text": "We use technical and organisational measures intended to protect personal data. No website or electronic transmission can be guaranteed to be completely secure. Please use a unique password and keep your account credentials confidential."
+      },
+      {
+        "type": "h2",
+        "text": "11. Children's privacy"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform is intended for adults aged 18 and over. We do not knowingly seek to provide accounts to children. Some partner offers may impose additional age or country restrictions."
+      },
+      {
+        "type": "h2",
+        "text": "12. Changes to this policy"
+      },
+      {
+        "type": "p",
+        "text": "This policy may be updated when features, partners, data flows or legal requirements change. The date at the top indicates when this policy was last updated. Material changes will be communicated through the website where appropriate."
+      },
+      {
+        "type": "h2",
+        "text": "13. Contact"
+      },
+      {
+        "type": "p",
+        "text": "For privacy questions or requests, contact the controller at info@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Back to Reward Platform"
+      }
+    ]
+  }
+}
