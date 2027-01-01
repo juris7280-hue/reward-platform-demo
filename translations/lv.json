@@ -115,5 +115,17 @@
   "legal.github": "GitHub privātuma paziņojums",
   "footer.notice": "Informatīva lapa pirms palaišanas. Pakalpojums pašlaik nepieņem lietotājus un nav savienots ar reklāmas partneri.",
   "footer.privacy": "Privātums un noteikumi",
-  "footer.impressum": "Juridiskā informācija"
+  "footer.impressum": "Juridiskā informācija",
+  "auth.consentLead": "Es piekrītu",
+  "auth.consentTerms": "Pakalpojuma noteikumiem",
+  "auth.consentJoin": "un apliecinu, ka esmu iepazinies ar",
+  "auth.consentPrivacy": "Privātuma politiku",
+  "auth.recoveryTitle": "Iestatīt jaunu paroli",
+  "legal.privacyP1": "Šī pirms-palaišanas lapa piedāvā brīvprātīgu reģistrāciju un pieteikšanos ar e-pastu, izmantojot Supabase. Supabase apstrādā konta informāciju autentifikācijas vajadzībām. Pašlaik nav aktīvas maksājumu funkcijas vai analītikas un reklāmu izsekošanas skriptu.",
+  "legal.privacyP2": "Tīmekļvietne tiek mitināta, izmantojot GitHub Pages. GitHub saskaņā ar saviem privātuma noteikumiem var apstrādāt tehnisko informāciju, kas nepieciešama vietnes piegādei un drošībai. Lasiet",
+  "legal.privacyP3": "Pirms kontu vai partneru piedāvājumu aktivizēšanas šo paziņojumu aizstās pilna privātuma politika, kurā būs norādīts pārzinis, kontaktinformācija, vāktie dati, apstrādes nolūki un tiesiskais pamats, saņēmēji, glabāšanas termiņi un lietotāju tiesības.",
+  "legal.termsP1": "Šī vietne pašlaik ir tikai informatīva pirms-palaišanas lapa. Tā nesniedz finanšu pakalpojumus, darbu, garantētus ienākumus, aktīvus reklāmas uzdevumus vai naudas izmaksas.",
+  "legal.termsP2": "Pēc pakalpojuma palaišanas atsevišķi noteikumi izskaidros atbilstības prasības, piedāvājumu nosacījumus, atlīdzības likmes, apstiprināšanu, anulēšanu, izmaksas sliekšņus, maksājumu veidus, sūdzības un konta slēgšanu. Par demonstrāciju vai neapstiprinātu darbību reāla atlīdzība nepienākas.",
+  "legal.termsP3": "Pirms pakalpojums pieņems lietotājus vai apstrādās atlīdzību maksājumus, tiks publicēta operatora juridiskā identitāte, reģistrētā/kontakta adrese un atbalsta kontaktinformācija.",
+  "footer.copyright": "© 2026 Reward Platform ·"
 }
