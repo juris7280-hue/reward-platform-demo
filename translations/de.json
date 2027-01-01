@@ -115,5 +115,17 @@
   "legal.github": "GitHub-Datenschutzerklärung",
   "footer.notice": "Informationsseite vor dem Start. Der Dienst nimmt derzeit keine Nutzer auf und ist nicht mit einem Werbepartner verbunden.",
   "footer.privacy": "Datenschutz und Bedingungen",
-  "footer.impressum": "Impressum"
+  "footer.impressum": "Impressum",
+  "auth.consentLead": "Ich stimme den",
+  "auth.consentTerms": "Nutzungsbedingungen",
+  "auth.consentJoin": "zu und bestätige, dass ich die",
+  "auth.consentPrivacy": "Datenschutzerklärung",
+  "auth.recoveryTitle": "Neues Passwort festlegen",
+  "legal.privacyP1": "Diese Vorabseite bietet eine optionale Registrierung und Anmeldung per E-Mail über Supabase. Supabase verarbeitet Kontodaten zur Authentifizierung. Es gibt keine aktive Zahlungsfunktion und keine Analyse- oder Werbe-Tracking-Skripte.",
+  "legal.privacyP2": "Die Website wird über GitHub Pages gehostet. GitHub kann technische Informationen verarbeiten, die zur Bereitstellung und Sicherheit der Website erforderlich sind, und zwar gemäß den eigenen Datenschutzbestimmungen. Lesen Sie die",
+  "legal.privacyP3": "Bevor Konten oder Partnerangebote aktiviert werden, wird dieser Hinweis durch eine vollständige Datenschutzerklärung ersetzt, die Verantwortlichen, Kontaktdaten, erhobene Daten, Zwecke, Rechtsgrundlagen, Empfänger, Speicherfristen und Nutzerrechte nennt.",
+  "legal.termsP1": "Diese Website ist ausschließlich eine Informationsseite vor dem Start. Sie bietet keine Finanzdienstleistungen, Beschäftigung, garantierten Einnahmen, aktiven Werbeaufgaben oder Barauszahlungen.",
+  "legal.termsP2": "Mit dem Start des Dienstes erläutern gesonderte Bedingungen Teilnahmeberechtigung, Angebotsanforderungen, Prämienraten, Bestätigung, Rückbuchungen, Auszahlungsschwellen, Zahlungsmethoden, Beschwerden und Kontoschließung. Für eine Demonstration oder eine nicht bestätigte Aktion besteht kein Anspruch auf eine echte Prämie.",
+  "legal.termsP3": "Die rechtliche Identität des Betreibers, die Geschäfts- bzw. Kontaktanschrift und der Supportkontakt werden veröffentlicht, bevor der Dienst Nutzer annimmt oder Prämienzahlungen verarbeitet.",
+  "footer.copyright": "© 2026 Reward Platform ·"
 }
