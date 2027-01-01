@@ -115,5 +115,17 @@
   "legal.github": "Oświadczenie o prywatności GitHub",
   "footer.notice": "Strona informacyjna przed uruchomieniem. Usługa obecnie nie przyjmuje użytkowników i nie jest połączona z partnerem reklamowym.",
   "footer.privacy": "Prywatność i warunki",
-  "footer.impressum": "Informacje prawne"
+  "footer.impressum": "Informacje prawne",
+  "auth.consentLead": "Akceptuję",
+  "auth.consentTerms": "Regulamin",
+  "auth.consentJoin": "i potwierdzam zapoznanie się z",
+  "auth.consentPrivacy": "Polityką prywatności",
+  "auth.recoveryTitle": "Ustaw nowe hasło",
+  "legal.privacyP1": "Ta strona przed uruchomieniem umożliwia dobrowolną rejestrację i logowanie za pomocą adresu e-mail przez Supabase. Supabase przetwarza dane konta w celu uwierzytelniania. Nie działa tu funkcja płatności ani skrypty analityczne lub śledzące reklamy.",
+  "legal.privacyP2": "Strona jest hostowana za pomocą GitHub Pages. GitHub może przetwarzać informacje techniczne niezbędne do udostępniania i zabezpieczenia strony zgodnie z własnymi zasadami prywatności. Przeczytaj",
+  "legal.privacyP3": "Przed uruchomieniem kont lub ofert partnerów niniejsza informacja zostanie zastąpiona pełną polityką prywatności wskazującą administratora, dane kontaktowe, zbierane dane, cele i podstawy prawne przetwarzania, odbiorców, okresy przechowywania oraz prawa użytkowników.",
+  "legal.termsP1": "Ta strona ma obecnie wyłącznie charakter informacyjny i poprzedza uruchomienie usługi. Nie świadczy usług finansowych, nie oferuje zatrudnienia ani gwarantowanego dochodu, aktywnych zadań reklamowych lub wypłat gotówkowych.",
+  "legal.termsP2": "Po uruchomieniu usługi odrębny regulamin wyjaśni kryteria uczestnictwa, wymagania ofert, stawki nagród, potwierdzanie, cofanie naliczeń, progi wypłat, metody płatności, reklamacje i zamykanie konta. Za demonstrację lub niepotwierdzone działanie nie przysługuje rzeczywista nagroda.",
+  "legal.termsP3": "Przed rozpoczęciem przyjmowania użytkowników lub przetwarzania wypłat zostaną opublikowane dane prawne operatora, adres rejestrowy/kontaktowy oraz kontakt do pomocy technicznej.",
+  "footer.copyright": "© 2026 Reward Platform ·"
 }
