@@ -115,5 +115,17 @@
   "legal.github": "GitHubi privaatsusavaldus",
   "footer.notice": "Käivitamiseelne teabeleht. Teenus ei võta praegu kasutajaid vastu ega ole reklaamipartneriga ühendatud.",
   "footer.privacy": "Privaatsus ja tingimused",
-  "footer.impressum": "Juriidiline teave"
+  "footer.impressum": "Juriidiline teave",
+  "auth.consentLead": "Nõustun",
+  "auth.consentTerms": "teenusetingimustega",
+  "auth.consentJoin": "ja kinnitan, et olen tutvunud",
+  "auth.consentPrivacy": "privaatsuspoliitikaga",
+  "auth.recoveryTitle": "Määra uus parool",
+  "legal.privacyP1": "See käivitamiseelne leht võimaldab soovi korral registreeruda ja e-posti kaudu Supabase’i abil sisse logida. Supabase töötleb kontoandmeid autentimiseks. Aktiivset maksefunktsiooni, analüütikat ega reklaamide jälgimise skripte ei ole.",
+  "legal.privacyP2": "Veebisaiti majutatakse GitHub Pagesi kaudu. GitHub võib oma privaatsustingimuste alusel töödelda veebisaidi edastamiseks ja turvamiseks vajalikke tehnilisi andmeid. Lugege",
+  "legal.privacyP3": "Enne kontode või partnerpakkumiste aktiveerimist asendatakse see teade täieliku privaatsuspoliitikaga, milles nimetatakse vastutav töötleja, kontaktandmed, kogutavad andmed, eesmärgid, õiguslikud alused, saajad, säilitustähtajad ja kasutajate õigused.",
+  "legal.termsP1": "See veebisait on praegu üksnes käivitamiseelne teabeleht. See ei paku finantsteenuseid ega tööd, ei taga sissetulekut ning siin ei ole aktiivseid reklaamiülesandeid ega rahalisi väljamakseid.",
+  "legal.termsP2": "Teenuse käivitamisel selgitatakse eraldi tingimustes osalemise nõudeid, pakkumiste tingimusi, tasumäärasid, kinnitamist, tagasipööramisi, väljamakse alampiire, makseviise, kaebusi ja konto sulgemist. Näidistoimingu või kinnitamata tegevuse eest tegelikku tasu ei maksta.",
+  "legal.termsP3": "Enne kasutajate vastuvõtmist või tasude väljamaksete töötlemist avaldatakse teenusepakkuja juriidiline identiteet, registreeritud/kontaktaadress ja tugiteenuse kontakt.",
+  "footer.copyright": "© 2026 Reward Platform ·"
 }
