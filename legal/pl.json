@@ -1,0 +1,366 @@
+{
+  "locale": "pl",
+  "translation_notice": "Tłumaczenie informacyjne. Angielska wersja jest tekstem referencyjnym. Przed uruchomieniem każde tłumaczenie musi zostać sprawdzone pod względem prawnym.",
+  "terms": {
+    "source_file": "terms.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Regulamin"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — europejskie nagrody, przejrzyście"
+      },
+      {
+        "type": "p",
+        "text": "Ostatnia aktualizacja: 30 grudnia 2026 r."
+      },
+      {
+        "type": "h2",
+        "text": "1. O Reward Platform"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform to strona internetowa przygotowywana do uruchomienia, której celem jest dostarczanie użytkownikom informacji o możliwościach zdobywania nagród online i ofertach partnerów."
+      },
+      {
+        "type": "h2",
+        "text": "2. Operator strony internetowej"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics"
+      },
+      {
+        "type": "p",
+        "text": "E-mail: info@rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Strona internetowa: rewardplatform.eu"
+      },
+      {
+        "type": "p",
+        "text": "Dodatkowe informacje prawne są dostępne na stronie Impressum."
+      },
+      {
+        "type": "h2",
+        "text": "3. Aktualny status strony internetowej"
+      },
+      {
+        "type": "p",
+        "text": "Strona internetowa jest obecnie w trakcie opracowywania. Oferty partnerów, środki z nagród i funkcje płatności nie są jeszcze dostępne. Obecnie nie gwarantuje się żadnych nagród ani płatności."
+      },
+      {
+        "type": "h2",
+        "text": "4. Konta użytkowników"
+      },
+      {
+        "type": "p",
+        "text": "Opcjonalna rejestracja konta i logowanie mogą być udostępniane za pośrednictwem Supabase. Użytkownicy odpowiadają za bezpieczeństwo swoich danych logowania oraz podawanie prawidłowych informacji."
+      },
+      {
+        "type": "h2",
+        "text": "5. Oferty partnerów i nagrody"
+      },
+      {
+        "type": "p",
+        "text": "Gdy oferty partnerów staną się dostępne, będą podlegać odpowiednim warunkom danego partnera. Uprawnienie do nagrody i jej zatwierdzenie mogą zależeć od procedury weryfikacyjnej partnera."
+      },
+      {
+        "type": "h2",
+        "text": "6. Działania zabronione"
+      },
+      {
+        "type": "p",
+        "text": "Użytkownikom nie wolno manipulować systemami nagród, podawać fałszywych informacji, generować sztucznej aktywności ani zakłócać bezpieczeństwa i działania strony internetowej."
+      },
+      {
+        "type": "h2",
+        "text": "7. Usługi podmiotów trzecich"
+      },
+      {
+        "type": "p",
+        "text": "Strona internetowa może korzystać z usług podmiotów trzecich w zakresie hostingu, uwierzytelniania i ofert partnerów. Usługi te mogą mieć własne warunki korzystania i polityki prywatności."
+      },
+      {
+        "type": "h2",
+        "text": "8. Dostępność i zmiany"
+      },
+      {
+        "type": "p",
+        "text": "Możemy aktualizować, zawieszać lub wycofywać funkcje strony internetowej. Niniejszy regulamin może być aktualizowany wraz z rozwojem platformy."
+      },
+      {
+        "type": "h2",
+        "text": "9. Odpowiedzialność"
+      },
+      {
+        "type": "p",
+        "text": "Żadne postanowienie niniejszego regulaminu nie ogranicza odpowiedzialności w przypadkach, w których takie ograniczenie jest zabronione przez obowiązujące prawo lub narusza bezwzględnie obowiązujące prawa konsumentów."
+      },
+      {
+        "type": "h2",
+        "text": "10. Prawo właściwe"
+      },
+      {
+        "type": "p",
+        "text": "Zastosowanie mają odpowiednie przepisy prawa niemieckiego i Unii Europejskiej, bez uszczerbku dla bezwzględnie obowiązujących praw konsumentów."
+      },
+      {
+        "type": "h2",
+        "text": "11. Kontakt"
+      },
+      {
+        "type": "p",
+        "text": "W razie pytań prosimy o kontakt pod adresem info@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Powrót do Reward Platform"
+      }
+    ]
+  },
+  "privacy": {
+    "source_file": "datenschutz.html",
+    "content": [
+      {
+        "type": "h1",
+        "text": "Polityka prywatności"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform — europejskie nagrody, przejrzyście"
+      },
+      {
+        "type": "p",
+        "text": "Ostatnia aktualizacja: 1 stycznia 2027 r."
+      },
+      {
+        "type": "p",
+        "text": "Ważne: Reward Platform jest przygotowywana do uruchomienia. Niektóre elementy kont użytkowników i integracji z partnerami są testowane. Dostępność strony partnera lub integracji testowej nie oznacza, że dostępne są wypłaty pieniężne ani że usługa nagród została w pełni uruchomiona. Niniejsza informacja opisuje przetwarzanie danych, które według aktualnej wiedzy jest planowane lub realizowane przez obecną stronę internetową. Należy ją zweryfikować i uzupełnić po ostatecznym ustaleniu dostawców, funkcji i zasad działania."
+      },
+      {
+        "type": "h2",
+        "text": "1. Administrator i dane kontaktowe"
+      },
+      {
+        "type": "p",
+        "text": "Administratorem odpowiedzialnym za dane osobowe przetwarzane przez Reward Platform jest:"
+      },
+      {
+        "type": "p",
+        "text": "Juris Kapkovics | Am Thomelt-Grund 13 | 04603 Nobitz | Niemcy"
+      },
+      {
+        "type": "p",
+        "text": "Kontakt w sprawach prywatności: info@rewardplatform.eu"
+      },
+      {
+        "type": "h2",
+        "text": "2. Dane osobowe, które mogą być przetwarzane"
+      },
+      {
+        "type": "p",
+        "text": "W zależności od używanych funkcji mogą być przetwarzane następujące kategorie danych:"
+      },
+      {
+        "type": "li",
+        "text": "Dane konta: adres e-mail, identyfikator konta, nazwa wyświetlana oraz dane uwierzytelniające wymagane do utworzenia i zabezpieczenia konta."
+      },
+      {
+        "type": "li",
+        "text": "Dane portfela i nagród: identyfikator użytkownika, saldo punktów, kwota nagrody, nazwa i identyfikator oferty lub ankiety, nazwa partnera, identyfikator transakcji, status transakcji, znaczniki czasu i informacje o cofnięciu transakcji."
+      },
+      {
+        "type": "li",
+        "text": "Dane techniczne i dotyczące bezpieczeństwa: adres IP, informacje o przeglądarce i urządzeniu, dane dziennika oraz sygnały bezpieczeństwa, jeśli są zbierane przez dostawcę hostingu strony, dostawcę uwierzytelniania lub partnera."
+      },
+      {
+        "type": "li",
+        "text": "Dane dotyczące ofert partnerów: informacje o otwartej lub ukończonej ofercie albo ankiecie, status kwalifikacji i ukończenia oraz identyfikatory potrzebne do przypisania i weryfikacji nagrody."
+      },
+      {
+        "type": "li",
+        "text": "Korespondencja z pomocą techniczną: informacje, które zdecydujesz się przekazać podczas kontaktu z nami."
+      },
+      {
+        "type": "p",
+        "text": "Prosimy nie przesyłać haseł, danych kart płatniczych ani innych wrażliwych informacji w wiadomościach do pomocy technicznej."
+      },
+      {
+        "type": "h2",
+        "text": "3. Cele przetwarzania danych i podstawy prawne"
+      },
+      {
+        "type": "p",
+        "text": "Przetwarzamy dane osobowe wyłącznie wtedy, gdy istnieje odpowiednia podstawa prawna. W zależności od funkcji i okoliczności może ona obejmować:"
+      },
+      {
+        "type": "li",
+        "text": "podejmowanie działań na Twoje żądanie oraz udostępnianie funkcji konta lub platformy (art. 6 ust. 1 lit. b RODO);"
+      },
+      {
+        "type": "li",
+        "text": "prowadzenie, zabezpieczanie i rozwiązywanie problemów strony internetowej oraz zapobieganie oszustwom lub wielokrotnym roszczeniom o nagrody, jeżeli nasze prawnie uzasadnione interesy nie przeważają nad Twoimi prawami (art. 6 ust. 1 lit. f);"
+      },
+      {
+        "type": "li",
+        "text": "wypełnianie obowiązków prawnych (art. 6 ust. 1 lit. c);"
+      },
+      {
+        "type": "li",
+        "text": "zgodę, gdy jest wymagana, w tym w przypadku niekoniecznych plików cookie lub podobnych technologii (art. 6 ust. 1 lit. a)."
+      },
+      {
+        "type": "p",
+        "text": "Jeżeli przetwarzanie opiera się na zgodzie, możesz ją wycofać w dowolnym momencie. Wycofanie zgody nie wpływa na zgodność z prawem przetwarzania dokonanego przed jej wycofaniem."
+      },
+      {
+        "type": "h2",
+        "text": "4. Uwierzytelnianie kont i hosting"
+      },
+      {
+        "type": "p",
+        "text": "Strona internetowa jest hostowana za pośrednictwem GitHub Pages. Do uwierzytelniania kont i powiązanych funkcji konta używany jest Supabase. Dostawcy ci mogą przetwarzać informacje techniczne lub informacje o koncie w celu świadczenia, utrzymywania i zabezpieczania swoich usług, zgodnie z własnymi warunkami i informacjami o prywatności."
+      },
+      {
+        "type": "li",
+        "text": "Polityka prywatności Supabase"
+      },
+      {
+        "type": "li",
+        "text": "Oświadczenie GitHub dotyczące prywatności"
+      },
+      {
+        "type": "h2",
+        "text": "5. Partnerzy oferujący nagrody i ankiety"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform opracowuje integracje z zewnętrznymi dostawcami ofert i ankiet. Należą do nich Offerwall.GG i Moonetix. Inni dostawcy mogą zostać dodani dopiero po sprawdzeniu wymagań dotyczących ich integracji i zatwierdzenia. Niektóre usługi partnerów mogą otwierać się na stronie kontrolowanej przez partnera, a nie bezpośrednio w Reward Platform."
+      },
+      {
+        "type": "p",
+        "text": "Jeśli zdecydujesz się skorzystać z oferty partnera, partner może otrzymać identyfikatory i informacje techniczne potrzebne do wyświetlenia oferty, sprawdzenia kwalifikacji, wykrywania nadużyć i zgłoszenia ukończenia. Reward Platform może otrzymać powiadomienie postback lub powiadomienie o transakcji zawierające takie informacje jak identyfikator użytkownika, identyfikator transakcji, nazwa oferty, kwota nagrody i status. Informacje te są wykorzystywane do przypisywania, weryfikowania, przyznawania lub cofania nagród oraz zapobiegania wielokrotnym lub nieuczciwym roszczeniom."
+      },
+      {
+        "type": "p",
+        "text": "Dostawcy usług partnerskich mogą działać jako niezależni administratorzy danych w odniesieniu do danych zbieranych bezpośrednio za pośrednictwem ich własnych usług. Do takiego przetwarzania mają zastosowanie ich własne informacje o prywatności. Przed udziałem zapoznaj się z informacjami partnera dotyczącymi prywatności. Reward Platform nie kontroluje niezależnego przetwarzania danych ani praktyk przechowywania stosowanych przez partnera."
+      },
+      {
+        "type": "p",
+        "text": "Zaktualizujemy tę sekcję o dane odpowiednich dostawców, cele, przepływy danych i odnośniki do ich informacji o prywatności po zatwierdzeniu i uruchomieniu każdego partnera."
+      },
+      {
+        "type": "h2",
+        "text": "6. Pliki cookie, analityka i reklama"
+      },
+      {
+        "type": "p",
+        "text": "Strona internetowa może wykorzystywać wyłącznie niezbędne mechanizmy przechowywania danych w przeglądarce lub podobne technologie do uwierzytelniania, obsługi sesji i zapewnienia bezpieczeństwa. Strony partnerów zewnętrznych mogą używać własnych plików cookie, pikseli lub technologii atrybucji zgodnie z własnymi informacjami o prywatności. Nie twierdzimy, że strony partnerów są wolne od śledzenia."
+      },
+      {
+        "type": "p",
+        "text": "Niekonieczne pliki cookie lub podobne technologie będą wykorzystywane wyłącznie po uzyskaniu wymaganej zgody. Niniejsza polityka zostanie zaktualizowana, jeśli zostaną wprowadzone narzędzia analityczne lub dodatkowe technologie reklamowe."
+      },
+      {
+        "type": "h2",
+        "text": "7. Odbiorcy danych i przekazywanie danych za granicę"
+      },
+      {
+        "type": "p",
+        "text": "Dane mogą być ujawniane opisanym powyżej partnerom świadczącym usługi hostingu, uwierzytelniania, infrastruktury i nagród, jeżeli jest to niezbędne do świadczenia danej usługi. Dane mogą być również ujawniane, gdy wymaga tego prawo lub gdy jest to konieczne do ochrony praw, bezpieczeństwa i integralności użytkowników oraz platformy."
+      },
+      {
+        "type": "p",
+        "text": "Niektórzy dostawcy mogą przetwarzać dane poza Europejskim Obszarem Gospodarczym. W takich przypadkach dostawca i administrator muszą opierać się na odpowiednim mechanizmie przekazywania danych przewidzianym w RODO, takim jak decyzja stwierdzająca odpowiedni stopień ochrony lub odpowiednie zabezpieczenia. Należy sprawdzić dokumentację dostawcy właściwą dla konkretnej używanej usługi."
+      },
+      {
+        "type": "h2",
+        "text": "8. Okres przechowywania"
+      },
+      {
+        "type": "p",
+        "text": "Przechowujemy dane osobowe tylko tak długo, jak jest to konieczne do celów opisanych w niniejszej polityce, w tym obsługi konta, rozliczania nagród, rozpatrywania sporów, zapewnienia bezpieczeństwa i wypełniania obowiązujących obowiązków prawnych. Okresy przechowywania zależą od rodzaju dokumentacji oraz odpowiednich wymogów prawnych lub operacyjnych. Dostawcy usług partnerskich mogą stosować własne okresy przechowywania danych, które zbierają."
+      },
+      {
+        "type": "h2",
+        "text": "9. Twoje prawa"
+      },
+      {
+        "type": "p",
+        "text": "Z zastrzeżeniem warunków i wyjątków określonych w RODO możesz mieć prawo do:"
+      },
+      {
+        "type": "li",
+        "text": "uzyskania dostępu do swoich danych osobowych;"
+      },
+      {
+        "type": "li",
+        "text": "żądania sprostowania lub usunięcia danych;"
+      },
+      {
+        "type": "li",
+        "text": "żądania ograniczenia przetwarzania;"
+      },
+      {
+        "type": "li",
+        "text": "wniesienia sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionych interesach;"
+      },
+      {
+        "type": "li",
+        "text": "otrzymania przekazanych przez siebie danych w formacie umożliwiającym ich przenoszenie, jeśli ma to zastosowanie;"
+      },
+      {
+        "type": "li",
+        "text": "wycofania zgody, jeżeli przetwarzanie opiera się na zgodzie;"
+      },
+      {
+        "type": "li",
+        "text": "wniesienia skargi do właściwego organu nadzorczego ds. ochrony danych."
+      },
+      {
+        "type": "p",
+        "text": "Aby skorzystać ze swoich praw, skontaktuj się z nami pod adresem info@rewardplatform.eu. Możesz również skontaktować się z organem ochrony danych właściwym dla Twojego miejsca zamieszkania lub siedziby administratora."
+      },
+      {
+        "type": "h2",
+        "text": "10. Bezpieczeństwo"
+      },
+      {
+        "type": "p",
+        "text": "Stosujemy środki techniczne i organizacyjne mające na celu ochronę danych osobowych. Nie można zagwarantować całkowitego bezpieczeństwa strony internetowej ani transmisji elektronicznej. Używaj unikalnego hasła i zachowuj poufność danych logowania do konta."
+      },
+      {
+        "type": "h2",
+        "text": "11. Prywatność dzieci"
+      },
+      {
+        "type": "p",
+        "text": "Reward Platform jest przeznaczona dla osób dorosłych w wieku co najmniej 18 lat. Nie staramy się świadomie udostępniać kont dzieciom. Niektóre oferty partnerów mogą podlegać dodatkowym ograniczeniom wiekowym lub krajowym."
+      },
+      {
+        "type": "h2",
+        "text": "12. Zmiany niniejszej polityki"
+      },
+      {
+        "type": "p",
+        "text": "Niniejsza polityka może być aktualizowana w przypadku zmian funkcji, partnerów, przepływów danych lub wymogów prawnych. Data u góry wskazuje, kiedy polityka została ostatnio zaktualizowana. O istotnych zmianach będziemy informować za pośrednictwem strony internetowej, jeśli będzie to właściwe."
+      },
+      {
+        "type": "h2",
+        "text": "13. Kontakt"
+      },
+      {
+        "type": "p",
+        "text": "W sprawach dotyczących prywatności lub wniosków prosimy o kontakt z administratorem pod adresem info@rewardplatform.eu."
+      },
+      {
+        "type": "p",
+        "text": "Powrót do Reward Platform"
+      }
+    ]
+  }
+}
