@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101a3c">
+<title>Reward Platform — Admin</title>
+<style>
+:root{color-scheme:dark;--bg:#0d1022;--panel:#171b35;--line:#303657;--text:#f4f1ff;--muted:#aeb5d3;--gold:#ffd36e;--purple:#a83bc4}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 20% 0,#30204d 0,transparent 42%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,Arial,sans-serif}
+header{padding:18px 24px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:#101329dd}
+.brand{font-size:20px;font-weight:800}.brand span{color:var(--gold)}button{font:inherit;cursor:pointer;border:1px solid #6b4382;background:linear-gradient(135deg,#a83bc4,#7131a0);color:white;border-radius:10px;padding:9px 14px;font-weight:700}button:disabled{opacity:.55;cursor:wait}
+.shell{max-width:1400px;margin:auto;padding:22px;display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px}
+nav,.panel,.metric{background:#171b35ed;border:1px solid var(--line);border-radius:16px}
+nav{padding:12px;height:max-content;position:sticky;top:16px}nav button{display:block;width:100%;text-align:left;margin:3px 0;background:transparent;border-color:transparent;color:#d9d9ef}nav button.active,nav button:hover{background:#302044;border-color:#69427b;color:var(--gold)}
+main{min-width:0}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}h1{font-size:26px;margin:0;color:var(--gold)}h2{font-size:18px;margin:0 0 14px}.muted{color:var(--muted)}.notice{padding:14px 16px;border:1px solid #755c38;background:#382b20;border-radius:12px;color:#ffe4ae;margin-bottom:16px}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}.metric{padding:16px}.metric small{display:block;color:var(--muted)}.metric strong{font-size:26px;display:block;margin-top:5px}
+.panel{padding:18px;margin-bottom:16px;overflow:hidden}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:620px}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid #303657;vertical-align:top}th{font-size:12px;color:var(--gold);text-transform:uppercase;letter-spacing:.04em}td{font-size:13px;color:#eeeafa}.empty{padding:18px;color:var(--muted)}.error{color:#ffb5b5}.hidden{display:none!important}.pill{display:inline-block;border-radius:99px;background:#302044;padding:3px 9px;color:#f5d9ff;font-size:12px}
+@media(max-width:850px){.shell{grid-template-columns:1fr;padding:12px}nav{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header><div class="brand">Reward <span>Platform</span> · Admin</div><div><span id="who" class="muted">Pārbauda piekļuvi…</span> <button id="refresh" type="button">Atjaunot</button> <button id="logout" type="button">Iziet</button></div></header>
+<div class="shell hidden" id="app">
+<nav aria-label="Administratora sadaļas">
+<button class="active" data-page="overview">Pārskats</button>
+<button data-page="users">Lietotāji</button>
+<button data-page="wallets">Punktu maki</button>
+<button data-page="partners">Partneri</button>
+<button data-page="payouts">Izmaksas</button>
+<button data-page="finance">Finanses un nodokļi</button>
+<button data-page="stats">Statistika</button>
+<button data-page="security">Drošība un vēsture</button>
+</nav>
+<main>
+<div class="topline"><div><h1 id="page-title">Pārskats</h1><div class="muted" id="updated">Dati tiek ielādēti…</div></div></div>
+<div class="notice">Administratora panelis ir tikai lasīšanas režīmā. Šeit nevar mainīt punktus, apstiprināt izmaksas vai rediģēt lietotāju kontus.</div>
+<section id="page-overview">
+<div class="metrics">
+<div class="metric"><small>Lietotāji</small><strong id="m-users">—</strong></div>
+<div class="metric"><small>Punktu maki</small><strong id="m-wallets">—</strong></div>
+<div class="metric"><small>Izmaksu pieprasījumi</small><strong id="m-payouts">—</strong></div>
+<div class="metric"><small>Partneru notikumi</small><strong id="m-events">—</strong></div>
+</div><div class="panel"><h2>Pēdējie izmaksu pieprasījumi</h2><div id="recent-payouts" class="empty">Dati tiek ielādēti…</div></div>
+</section>
+<section id="page-users" class="hidden"><div class="panel"><h2>Lietotāju konti</h2><div id="users-table" class="empty">Dati tiek ielādēti…</div></div></section>
+<section id="page-wallets" class="hidden"><div class="panel"><h2>Punktu maki</h2><div id="wallets-table" class="empty">Dati tiek ielādēti…</div></div></section>
+<section id="page-partners" class="hidden"><div class="panel"><h2>Partneru notikumi</h2><div id="partners-table" class="empty">Dati tiek ielādēti…</div></div><div class="panel"><h2>TheoremReach atlikumi</h2><div id="debts-table" class="empty">Dati tiek ielādēti…</div></div></section>
+<section id="page-payouts" class="hidden"><div class="panel"><h2>Izmaksu pieprasījumi</h2><div id="payouts-table" class="empty">Dati tiek ielādēti…</div></div></section>
+<section id="page-finance" class="hidden"><div class="panel"><h2>Finanšu datu pārskats</h2><p class="muted">Šī sākotnējā versija rāda datubāzē saglabātos darījumu un izmaksu ierakstus. Nodokļu aprēķini un grāmatvedības pārskati nav aktivizēti, jo vispirms jāapstiprina partneru un darījumu uzskaites definīcijas.</p><div id="finance-table" class="empty">Dati tiek ielādēti…</div></div></section>
+<section id="page-stats" class="hidden"><div class="panel"><h2>Statistika</h2><div id="stats-content" class="empty">Dati tiek ielādēti…</div></div></section>
+<section id="page-security" class="hidden"><div class="panel"><h2>Drošība un darbību vēsture</h2><p class="muted">Šajā datubāzē pārbaudītajās tabulās nav atsevišķas administratora darbību žurnāla tabulas. Tāpēc šeit netiek izdomāta vai attēlota neesoša vēsture.</p><p class="muted">Administratora panelis neveic rakstīšanas darbības. Piekļuve datiem tiek kontrolēta ar Supabase Row Level Security politikām.</p></div></section>
+</main></div>
+<div id="status" class="notice" style="max-width:900px;margin:28px auto">Pārbauda administratora kontu…</div>
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+const supabase=createClient('https://vsgwjmbrfqgammkbesrk.supabase.co','sb_publishable_iaw4p5NIQuTeT7g9pso-PQ_Pygc8fK0');
+const $=id=>document.getElementById(id);
+let cache={profiles:[],wallets:[],transactions:[],payouts:[],events:[],debts:[]};
+const titles={overview:'Pārskats',users:'Lietotāji',wallets:'Punktu maki',partners:'Partneri',payouts:'Izmaksas',finance:'Finanses un nodokļi',stats:'Statistika',security:'Drošība un vēsture'};
+function safe(v){return v===null||v===undefined?'—':String(v)}
+function table(target,headers,rows){const el=$(target);if(!rows.length){el.innerHTML='<div class="empty">Ierakstu nav.</div>';return}const wrap=document.createElement('div');wrap.className='table-wrap';const t=document.createElement('table');const thead=document.createElement('thead');const hr=document.createElement('tr');headers.forEach(h=>{const th=document.createElement('th');th.textContent=h;hr.append(th)});thead.append(hr);t.append(thead);const body=document.createElement('tbody');rows.forEach(row=>{const tr=document.createElement('tr');row.forEach(value=>{const td=document.createElement('td');td.textContent=safe(value);tr.append(td)});body.append(tr)});t.append(body);wrap.append(t);el.replaceChildren(wrap)}
+function showPage(name){document.querySelectorAll('main section').forEach(s=>s.classList.toggle('hidden',s.id!=='page-'+name));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===name));$('page-title').textContent=titles[name]}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+async function load(){
+ $('status').textContent='Pārbauda administratora piekļuvi…';
+ const {data:{user},error:userError}=await supabase.auth.getUser();
+ if(userError||!user){$('status').textContent='Lūdzu, vispirms pieslēdzieties ar administratora kontu.';return}
+ const {data:profile,error:profileError}=await supabase.from('profiles').select('role,display_name').eq('id',user.id).maybeSingle();
+ if(profileError||profile?.role!=='admin'){$('status').textContent='Piekļuve liegta. Šis konts nav administrators.';return}
+ $('who').textContent='Administrators: '+(profile.display_name||user.email||'');
+ $('status').classList.add('hidden');$('app').classList.remove('hidden');
+ const specs=[
+  ['profiles','profiles','id,display_name,country,role,created_at'],
+  ['wallets','wallets','user_id,points,updated_at'],
+  ['transactions','point_transactions','id,user_id,amount,reason,status,created_at,provider,payout_usd,offer_name'],
+  ['payouts','payout_requests','id,user_id,points,payout_method,status,created_at,gift_card_brand,gift_card_country'],
+  ['events','moonetix_events','transaction_id,user_id,reward_points,reversed_points,event_status,created_at'],
+  ['debts','theoremreach_debts','user_id,debt_points,updated_at']
+ ];
+ const results=await Promise.all(specs.map(async ([key,tableName,columns])=>({key,...await supabase.from(tableName).select(columns).order('created_at',{ascending:false}).limit(500)})));
+ for(const r of results){if(r.error){console.warn(r.key,r.error.message);cache[r.key]=[]}else cache[r.key]=r.data||[]}
+ $('m-users').textContent=cache.profiles.length;$('m-wallets').textContent=cache.wallets.length;$('m-payouts').textContent=cache.payouts.length;$('m-events').textContent=cache.events.length;
+ table('users-table',['ID','Vārds','Valsts','Loma','Izveidots'],cache.profiles.map(x=>[x.id,x.display_name,x.country,x.role,x.created_at]));
+ table('wallets-table',['Lietotāja ID','Punkti','Atjaunots'],cache.wallets.map(x=>[x.user_id,x.points,x.updated_at]));
+ table('payouts-table',['ID','Lietotāja ID','Punkti','Veids','Statuss','Izveidots','Dāvanu karte','Valsts'],cache.payouts.map(x=>[x.id,x.user_id,x.points,x.payout_method,x.status,x.created_at,x.gift_card_brand,x.gift_card_country]));
+ table('recent-payouts',['Lietotāja ID','Punkti','Veids','Statuss','Datums'],cache.payouts.slice(0,8).map(x=>[x.user_id,x.points,x.payout_method,x.status,x.created_at]));
+ table('partners-table',['Darījuma ID','Lietotāja ID','Atlīdzības punkti','Atgrieztie punkti','Statuss','Datums'],cache.events.map(x=>[x.transaction_id,x.user_id,x.reward_points,x.reversed_points,x.event_status,x.created_at]));
+ table('debts-table',['Lietotāja ID','Parāda punkti','Atjaunots'],cache.debts.map(x=>[x.user_id,x.debt_points,x.updated_at]));
+ table('finance-table',['Partneris','Darījumu ieraksti','Punktu summa'],Object.entries(cache.transactions.reduce((a,x)=>{const k=x.provider||'Nav norādīts';a[k]??={n:0,sum:0};a[k].n++;a[k].sum+=Number(x.amount)||0;return a},{})).map(([k,v])=>[k,v.n,v.sum]));
+ const byMethod=cache.payouts.reduce((a,x)=>{const k=x.payout_method||'Nav norādīts';a[k]=(a[k]||0)+1;return a},{});
+ $('stats-content').textContent='Lietotāji: '+cache.profiles.length+'. Punktu maki: '+cache.wallets.length+'. Partneru darījumu ieraksti: '+cache.transactions.length+'. Moonetix notikumi: '+cache.events.length+'. Izmaksu pieprasījumi pēc veida: '+(Object.entries(byMethod).map(([k,v])=>k+': '+v).join('; ')||'nav datu')+'. Dati ir ierobežoti līdz pēdējiem 500 ierakstiem katrā tabulā.';
+ $('updated').textContent='Atjaunots: '+new Date().toLocaleString('lv-LV');
+}
+$('refresh').addEventListener('click',()=>load());
+$('logout').addEventListener('click',async()=>{await supabase.auth.signOut();location.href='index.html'});
+await load();
+</script>
+</body></html>
