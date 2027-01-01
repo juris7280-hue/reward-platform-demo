@@ -1,0 +1,29 @@
+name: Translation checks
+
+on:
+  push:
+    branches:
+      - feature/multilingual-foundation
+    paths:
+      - "translations/**"
+      - "scripts/**"
+      - ".github/workflows/translation-checks.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-translations:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out branch
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Check translation dictionaries
+        run: node scripts/check-translations.mjs
+      - name: Test translation runtime
+        run: node scripts/test-i18n.mjs
