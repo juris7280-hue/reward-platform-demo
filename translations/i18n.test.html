@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reward Platform — i18n module test</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 18px;background:#10091f;color:#f7efff}
+h1{color:#ffd36e}pre{white-space:pre-wrap;background:#24143a;padding:16px;border-radius:12px}
+.pass{color:#8ee0a4}.fail{color:#ff9a9a}
+</style>
+</head>
+<body>
+<h1>Translation module test</h1>
+<p>This isolated test page does not load or modify the production site.</p>
+<pre id="results">Running tests…</pre>
+<script type="module">
+import { createI18n } from "./i18n.js";
+
+const output = document.getElementById("results");
+const lines = [];
+function check(name, condition) {
+  lines.push((condition ? "PASS " : "FAIL ") + name);
+  output.textContent = lines.join("\n");
+  if (!condition) throw new Error(name);
+}
+function memoryStorage(initial = {}) {
+  const values = new Map(Object.entries(initial));
+  return {
+    getItem: key => values.has(key) ? values.get(key) : null,
+    setItem: (key, value) => values.set(key, String(value))
+  };
+}
+
+try {
+  const storage = memoryStorage({ "reward-platform-locale": "lv" });
+  const i18n = createI18n({ storage });
+  const initial = await i18n.init();
+  check("Restores saved Latvian locale", initial === "lv");
+  check("Reports active locale", i18n.getLocale() === "lv");
+  check("Returns translated key value", i18n.t("language.name") === "Latviešu");
+  check("Replaces dynamic placeholders", i18n.t("auth.signedIn", { email: "test@example.com" }).includes("test@example.com"));
+  const switched = await i18n.setLocale("de");
+  check("Switches locale to German", switched === "de");
+  check("Persists explicit language choice", storage.getItem("reward-platform-locale") === "de");
+  check("Rejects unsupported locale by falling back to English", await i18n.setLocale("xx") === "en");
+  check("Unknown key falls back to key name", i18n.t("test.missing.key") === "test.missing.key");
+  output.textContent += "\n\nAll isolated browser checks passed.";
+  output.className = "pass";
+} catch (error) {
+  output.textContent += "\n\nTest stopped: " + error.message;
+  output.className = "fail";
+}
+</script>
+</body>
+</html>
