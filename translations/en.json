@@ -115,5 +115,17 @@
   "legal.github": "GitHub Privacy Statement",
   "footer.notice": "Pre-launch information page. The service is not currently accepting users and is not connected to an advertising partner.",
   "footer.privacy": "Privacy and terms",
-  "footer.impressum": "Impressum"
+  "footer.impressum": "Impressum",
+  "auth.consentLead": "I agree to the",
+  "auth.consentTerms": "Terms of Service",
+  "auth.consentJoin": "and acknowledge the",
+  "auth.consentPrivacy": "Privacy Policy",
+  "auth.recoveryTitle": "Set a new password",
+  "legal.privacyP1": "This pre-launch page provides optional email registration and sign-in through Supabase. Supabase processes account details for authentication. There is no live payment function or analytics/ad tracking script.",
+  "legal.privacyP2": "The website is hosted using GitHub Pages. GitHub may process technical information needed to deliver and secure the site under its own privacy terms. Read the",
+  "legal.privacyP3": "Before accounts or partner offers are enabled, this notice will be replaced with a full privacy policy identifying the controller, contact details, data collected, purposes, legal bases, recipients, retention periods and user rights.",
+  "legal.termsP1": "This site is an informational pre-launch page only. It does not provide financial services, employment, guaranteed income, live advertising tasks or cash payouts.",
+  "legal.termsP2": "When the service launches, separate terms will explain eligibility, offer requirements, reward rates, confirmation, reversals, payout thresholds, payment methods, complaints and account closure. No real reward is owed for a demonstration or unconfirmed action.",
+  "legal.termsP3": "The operator's legal identity, registered/contact address and support contact will be published before the service accepts users or processes reward payments.",
+  "footer.copyright": "© 2026 Reward Platform ·"
 }
