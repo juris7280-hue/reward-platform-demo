@@ -64,5 +64,5 @@ mounted.destroy();
 assert.equal(mounted.select.removed, true, "destroy removes selector");
 assert.equal(mounted.select.listeners.has("change"), false, "destroy removes event listener");
 
-assert.throws(() => mountLanguageSelector({ i18n: {}, mount }), TypeError);
+await assert.rejects(() => mountLanguageSelector({ i18n: {}, mount }), TypeError);
 console.log("Language selector tests passed.");
