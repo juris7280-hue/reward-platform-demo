@@ -116,7 +116,7 @@ button:disabled{opacity:.6;cursor:wait}
 <p class="auth-message" id="auth-message" role="status" aria-live="polite"></p></div>
 <div class="account-box"><strong>Account status</strong><p id="account-status">You are not signed in.</p>
 <div id="wallet-area" hidden><strong>Available points</strong><div class="points-number" id="points-balance">0</div><small>Test balance only. Rewards and payouts are not enabled.</small></div>
-<div class="account-actions"><button type="button" class="offer-button" id="open-offers" hidden>🎁 Open offers</button><button type="button" class="secondary" id="sign-out" hidden>Sign out</button></div>
+<div class="account-actions"><a href="dashboard.html" id="open-dashboard" hidden style="display:inline-block;text-decoration:none;border:1px solid rgba(255,220,150,.25);border-radius:10px;padding:11px 15px;background:linear-gradient(135deg,#a83bc4,#7131a0);color:#fff;font-weight:750;">📊 Open dashboard</a><button type="button" class="offer-button" id="open-offers" hidden>🎁 Open offers</button><button type="button" class="secondary" id="sign-out" hidden>Sign out</button></div>
 </div></div></section>
 
 <section class="section" id="about"><div class="section-head"><h2>About the project</h2><p>Our goal is to make rewarded offers easier to understand, with clear task requirements and honest reward tracking.</p></div>
@@ -196,12 +196,14 @@ async function refresh() {
     wallet.hidden = true;
     signOut.hidden = true;
     openOffers.hidden = true;
+    document.getElementById('open-dashboard').hidden = true;
     return;
   }
   statusText.textContent = 'Signed in as ' + user.email;
   wallet.hidden = false;
   signOut.hidden = false;
   openOffers.hidden = false;
+  document.getElementById('open-dashboard').hidden = false;
 
   const { data, error } = await supabase.from('wallets').select('points').eq('user_id', user.id).maybeSingle();
   if (error) {
