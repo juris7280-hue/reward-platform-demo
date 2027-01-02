@@ -6,27 +6,29 @@ Branch: `draft/payout-security-review`
 
 ## Offerwall.GG
 
-Source: https://offerwall.gg/legal/publisher-terms
-Additional sources:
+Sources:
+- https://offerwall.gg/legal/publisher-terms
 - https://offerwall.gg/help/topic/earnings
 - https://offerwall.gg/payouts
+- https://offerwall.gg/payouts/sepa
 
 Publicly stated terms:
 - Publisher is paid, not the end user; the publisher decides the reward amount and is responsible for paying users.
-- Conversion earnings are stated in USD, with rates set per account or placement.
+- Conversion earnings are stated in USD, at a rate set per account or placement.
 - Earnings are settled monthly, NET30 after the month earned.
 - Some advertiser-funded offers may be held until Offerwall.GG receives payment, up to 62 days after month end.
 - Minimum payout: USD 30 matured balance.
 - A requested payout debits the publisher balance at request time; one open payout at a time.
 - Requested payout is sent within 30 days.
 - Public page lists FaucetPay, PayPal, SEPA, ACH, SWIFT, and Revolut.
-- Offerwall.GG says it adds no fee for most listed methods; SWIFT sending charges and receiving/conversion charges may apply depending on bank/payment provider.
+- Offerwall.GG says it adds no fee of its own for most methods; SWIFT sending charges and receiving/conversion charges may apply depending on bank/payment provider.
+- SEPA page says euro-area/SEPA bank transfers, 2–3 working days after sending, and requires account holder, IBAN, BIC/SWIFT, bank name/country/address, plus complete publisher profile details.
 
 Platform implication:
 - Do not use the partner's publisher payout minimum ($30) as the platform's user payout minimum.
-- Use the actual per-conversion earnings and the account/placement rate, not estimated offer values.
+- Use actual per-conversion earnings and the account/placement rate, not estimated offer values.
 - Maintain a reserve for partner reversals and delayed advertiser settlement.
-- Confirm the actual account's payment terms and current method availability before modelling.
+- Confirm actual account terms and current method availability before modelling.
 
 ## Moonetix
 
@@ -34,22 +36,18 @@ Sources:
 - https://moonetix.com/publishers
 - https://moonetix.com/de/publishers
 
-Publicly stated terms on the English publisher page:
-- Monthly payouts.
-- Statement available on the 1st; after review, payouts are usually sent within 15 days.
-- Default minimum payout: USD 25.
-- Payment claim link is sent by email; available methods depend on country and include PayPal, bank transfer, USDC, USDT, or local e-wallet.
-- Partner reports signed postbacks for credited events and reversals.
-- Publisher chooses its virtual currency and the share of each payout allocated to users.
-
-Important regional/public-page difference:
-- The German publisher page states crypto minimum USD 25 and PayPal minimum USD 100, with PayPal fee 5.5% and crypto fee 1%. It lists supported crypto networks/assets. This differs in detail from the English page's broader summary.
-- Treat method-specific fees as unconfirmed for this publisher account until the dashboard/contract confirms which schedule applies.
+Publicly stated terms on the German publisher page:
+- Monthly payouts; statement is available on the 1st and payout is normally within 15 days after review (Net-15).
+- Crypto minimum payout: USD 25.
+- PayPal minimum payout: USD 100.
+- PayPal fee: 5.5%; listed crypto payout fee: 1%.
+- Publisher can define its virtual currency, its units per USD, and the share allocated to users.
+- Reversals are reported by a status-2 postback and deducted from publisher balance.
 
 Platform implication:
-- The user reward share and points conversion are publisher-controlled, but must be based on actual settled revenue and reversal risk.
-- Do not assume one fee schedule for all countries/methods.
-- Confirm approval status and account-specific payout details.
+- This regional page is more specific than the broad English summary; use it as a public reference for Germany, but verify the actual publisher account dashboard/contract before using these figures.
+- Model PayPal and crypto separately; do not assume the same minimum or fee.
+- Keep a reversal reserve.
 
 ## TheoremReach
 
@@ -58,7 +56,7 @@ Source: https://info.theoremreach.com/publisher-faqs/
 Publicly stated terms:
 - Publisher payments are NET60, sent at the beginning of the month.
 - Minimum payment: USD 50; smaller amounts roll over.
-- FAQ gives an example points conversion: 100 coins = USD 1, and explains that publishers can alter the exchange rate to retain a share. This is an example, not a required or recommended Reward Platform rate.
+- The FAQ's example explains 100 coins = USD 1 and says publishers can adjust the exchange rate to retain a share. This is an example, not a required or recommended Reward Platform rate.
 
 Platform implication:
 - Use NET60 timing in conservative cash-flow modelling.
@@ -68,6 +66,10 @@ Platform implication:
 ## CPX Research
 
 No verified public commercial terms were added to this snapshot. Publisher account was previously reported as awaiting manual approval; confirm current account status and inspect the publisher dashboard/contract after approval.
+
+## Email evidence check
+
+A search of the connected Gmail mailbox on 2027-01-02 did not locate relevant current publisher correspondence for Offerwall.GG, Moonetix, or TheoremReach, nor a CPX publisher approval email. Search results did not establish any current account approval or settled revenue. This is not proof that no such email exists in another mailbox or folder.
 
 ## Evidence still required
 
