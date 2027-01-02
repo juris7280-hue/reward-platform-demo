@@ -13,7 +13,8 @@ const checks = [
   ['HTTPS partner URL validation', /url\.protocol\s*!==\s*['"]https:['"]/],
   ['seven language options', /<option value="en">[\s\S]*?<option value="pl">/],
   ['pre-launch payout warning', /cannot currently be withdrawn/],
-  ['no payout write operation', !/from\(['"]payout_requests['"]\)\s*\.insert\s*\(/]
+  ['no payout write operation', !/from\(['"]payout_requests['"]\)\s*\.insert\s*\(/.test(html)],
+  ['no unresolved i18n initializer', !/\bcreateI18n\s*\(/.test(html)]
 ];
 for (const [name, pattern] of checks) {
   assert(pattern instanceof RegExp ? pattern.test(html) : pattern, `Dashboard check failed: ${name}`);
