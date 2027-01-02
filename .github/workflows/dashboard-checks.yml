@@ -1,0 +1,27 @@
+name: Dashboard checks
+
+on:
+  push:
+    branches:
+      - feature/launch-ready-dashboard
+    paths:
+      - "dashboard.html"
+      - "scripts/test-dashboard.mjs"
+      - ".github/workflows/dashboard-checks.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out branch
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Run dashboard safety checks
+        run: node scripts/test-dashboard.mjs
